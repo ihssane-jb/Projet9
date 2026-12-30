@@ -1,0 +1,113 @@
+{
+  "transport": {
+    "images": 135,
+    "groups": 55,
+    "polygons_converted": 104,
+    "original_splits": {
+      "test": 27,
+      "train": 81,
+      "valid": 27
+    },
+    "splits": {
+      "train": {
+        "images": 93,
+        "Bus": 33,
+        "Tram": 45,
+        "Metro": 33
+      },
+      "val": {
+        "images": 21,
+        "Bus": 8,
+        "Metro": 6,
+        "Tram": 11
+      },
+      "test": {
+        "images": 21,
+        "Tram": 13,
+        "Bus": 9,
+        "Metro": 9
+      }
+    },
+    "names": [
+      "Bus",
+      "Metro",
+      "Tram"
+    ],
+    "provenance": {
+      "workspace": "lab2-2hu69",
+      "project": "public-transport-bxwdm",
+      "version": 1,
+      "license": "CC BY 4.0",
+      "url": "https://universe.roboflow.com/lab2-2hu69/public-transport-bxwdm/dataset/1"
+    },
+    "seed": 42
+  },
+  "route": {
+    "images": 459,
+    "groups": 108,
+    "polygons_converted": 0,
+    "original_splits": {
+      "train": 459
+    },
+    "splits": {
+      "train": {
+        "images": 321,
+        "LED-Panel": 321
+      },
+      "val": {
+        "images": 72,
+        "LED-Panel": 75
+      },
+      "test": {
+        "images": 66,
+        "LED-Panel": 69
+      }
+    },
+    "names": [
+      "LED-Panel"
+    ],
+    "provenance": {
+      "workspace": "s-workspace-b9ro3",
+      "project": "bus-route-number-zitdp",
+      "version": 1,
+      "license": "CC BY 4.0",
+      "url": "https://universe.roboflow.com/s-workspace-b9ro3/bus-route-number-zitdp/dataset/1"
+    },
+    "seed": 42
+  },
+  "stop": {
+    "images": 131,
+    "groups": 131,
+    "polygons_converted": 135,
+    "original_splits": {
+      "test": 13,
+      "train": 92,
+      "valid": 26
+    },
+    "splits": {
+      "train": {
+        "images": 91,
+        "bus-stop": 95
+      },
+      "val": {
+        "images": 20,
+        "bus-stop": 20
+      },
+      "test": {
+        "images": 20,
+        "bus-stop": 20
+      }
+    },
+    "names": [
+      "bus-stop"
+    ],
+    "provenance": {
+      "workspace": "detectioncompetition",
+      "project": "busstop",
+      "version": 1,
+      "license": "CC BY 4.0",
+      "url": "https://universe.roboflow.com/detectioncompetition/busstop/dataset/1"
+    },
+    "seed": 42
+  }
+}

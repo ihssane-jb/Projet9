@@ -1,0 +1,5 @@
+names:
+- LED-Panel
+test: test/images
+train: train/images
+val: val/images

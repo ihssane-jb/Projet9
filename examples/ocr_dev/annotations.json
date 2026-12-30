@@ -1,0 +1,1211 @@
+[
+ {
+  "split": "train",
+  "group": "img__10_bus1_jpg",
+  "source": "data/route/train/images/00000_img__10_bus1_jpg.rf.0684776ee0355a44ab28fbf1a1c0a707.jpg",
+  "box": [
+   703.1600076000001,
+   167.90500629,
+   797.1200054,
+   258.21500175
+  ],
+  "roi": "000.jpg",
+  "numero": ""
+ },
+ {
+  "split": "train",
+  "group": "img__12_bus1_jpg",
+  "source": "data/route/train/images/00006_img__12_bus1_jpg.rf.024c55fe88bbb59fcc0a08bd45d9864c.jpg",
+  "box": [
+   1145.975005605,
+   181.74000239999998,
+   1269.925003215,
+   309.5799993
+  ],
+  "roi": "001.jpg",
+  "numero": ""
+ },
+ {
+  "split": "train",
+  "group": "img__13_bus1_jpg",
+  "source": "data/route/train/images/00009_img__13_bus1_jpg.rf.4d3e271db7f00c21192fcc3b76c057fe.jpg",
+  "box": [
+   765.0200085050001,
+   204.44999743,
+   884.740003635,
+   350.13000105
+  ],
+  "roi": "002.jpg",
+  "numero": ""
+ },
+ {
+  "split": "train",
+  "group": "img__14_bus1_jpg",
+  "source": "data/route/train/images/00012_img__14_bus1_jpg.rf.0984baf07d6f3b8a3d4dd7d0a1430c49.jpg",
+  "box": [
+   135.17499918000001,
+   102.15000250000001,
+   162.64499862,
+   133.3700004
+  ],
+  "roi": "003.jpg",
+  "numero": "78"
+ },
+ {
+  "split": "train",
+  "group": "img__15_bus1_jpg",
+  "source": "data/route/train/images/00015_img__15_bus1_jpg.rf.1d51940ef429756b6d1acb479ef4fa07.jpg",
+  "box": [
+   124.18000054,
+   102.32000128,
+   150.80000234,
+   133.28
+  ],
+  "roi": "004.jpg",
+  "numero": "78"
+ },
+ {
+  "split": "train",
+  "group": "img__16_bus1_jpg",
+  "source": "data/route/train/images/00018_img__16_bus1_jpg.rf.235f17205cc55213e31c0f33ed9ef06a.jpg",
+  "box": [
+   218.75000248,
+   90.24499833,
+   253.75000040000003,
+   154.85499934999999
+  ],
+  "roi": "005.jpg",
+  "numero": ""
+ },
+ {
+  "split": "train",
+  "group": "img__17_bus1_jpg",
+  "source": "data/route/train/images/00021_img__17_bus1_jpg.rf.5f3229b470e91a14690b581529aa9932.jpg",
+  "box": [
+   463.56000252,
+   167.49999768,
+   503.37999908,
+   246.87999623999997
+  ],
+  "roi": "006.jpg",
+  "numero": ""
+ },
+ {
+  "split": "train",
+  "group": "img__1_bus2_jpg",
+  "source": "data/route/train/images/00030_img__1_bus2_jpg.rf.52cc86d704a0d9b28fe016a2cfc82e9a.jpg",
+  "box": [
+   153.05500105,
+   62.525,
+   165.02500231,
+   97.415
+  ],
+  "roi": "007.jpg",
+  "numero": ""
+ },
+ {
+  "split": "train",
+  "group": "img__1_bus3_jpg",
+  "source": "data/route/train/images/00033_img__1_bus3_jpg.rf.3bd3a8275d9c2297d1761148acb66a06.jpg",
+  "box": [
+   2.370001000000001,
+   103.33999854,
+   37.370003200000006,
+   158.29999650000002
+  ],
+  "roi": "008.jpg",
+  "numero": "46"
+ },
+ {
+  "split": "train",
+  "group": "img__1_bus4_jpg",
+  "source": "data/route/train/images/00036_img__1_bus4_jpg.rf.3430389bb4d20adcba7377332c8f9629.jpg",
+  "box": [
+   440.66999972,
+   108.97000247999999,
+   487.71000363999997,
+   177.89000375999998
+  ],
+  "roi": "009.jpg",
+  "numero": ""
+ },
+ {
+  "split": "train",
+  "group": "img__1_bus5_jpg",
+  "source": "data/route/train/images/00039_img__1_bus5_jpg.rf.4414f8ef230d0d8e7d168accffc3f27d.jpg",
+  "box": [
+   389.26500120000003,
+   85.46999965000002,
+   423.2549988,
+   141.65000131
+  ],
+  "roi": "010.jpg",
+  "numero": "46"
+ },
+ {
+  "split": "train",
+  "group": "img__2_bus1_jpg",
+  "source": "data/route/train/images/00042_img__2_bus1_jpg.rf.3699ba4a5e139742a1a3d1b30c1d020c.jpg",
+  "box": [
+   397.13999466999996,
+   120.86000154,
+   443.60000156999996,
+   190.34000118
+  ],
+  "roi": "011.jpg",
+  "numero": ""
+ },
+ {
+  "split": "train",
+  "group": "img__2_bus3_jpg",
+  "source": "data/route/train/images/00048_img__2_bus3_jpg.rf.6253869f8ce554c6506f282d294b76a5.jpg",
+  "box": [
+   413.23000078999996,
+   95.045003125,
+   452.87000137000007,
+   154.154999975
+  ],
+  "roi": "012.jpg",
+  "numero": "46"
+ },
+ {
+  "split": "train",
+  "group": "img__3_bus1_jpg",
+  "source": "data/route/train/images/00051_img__3_bus1_jpg.rf.0fdb5e241e2bfa1d773b2755936bd900.jpg",
+  "box": [
+   436.21499562,
+   234.37000468000002,
+   495.52499717999996,
+   353.77000316
+  ],
+  "roi": "013.jpg",
+  "numero": "5"
+ },
+ {
+  "split": "train",
+  "group": "img__3_bus2_jpg",
+  "source": "data/route/train/images/00054_img__3_bus2_jpg.rf.1087e989e8357f0548802a6a8d453f3f.jpg",
+  "box": [
+   422.62500735000003,
+   113.28499769999998,
+   461.63500695,
+   169.15500054
+  ],
+  "roi": "014.jpg",
+  "numero": ""
+ },
+ {
+  "split": "train",
+  "group": "img__4_bus1_jpg",
+  "source": "data/route/train/images/00057_img__4_bus1_jpg.rf.71335a759063710776fbcb0d556e914e.jpg",
+  "box": [
+   184.86999089999998,
+   90.23499743999999,
+   234.1099971,
+   156.14499936
+  ],
+  "roi": "015.jpg",
+  "numero": ""
+ },
+ {
+  "split": "train",
+  "group": "img__4_bus4_jpg",
+  "source": "data/route/train/images/00060_img__4_bus4_jpg.rf.0c5f875bf13d0bf9e69b8254a12d915c.jpg",
+  "box": [
+   434.99000060000003,
+   61.94999971,
+   477.0300017200001,
+   117.94999864999998
+  ],
+  "roi": "016.jpg",
+  "numero": "46"
+ },
+ {
+  "split": "train",
+  "group": "img__4_bus6_jpg",
+  "source": "data/route/train/images/00066_img__4_bus6_jpg.rf.1326799123f7d71f617a65a262a38b17.jpg",
+  "box": [
+   144.10999884,
+   66.780001785,
+   156.78999828000002,
+   101.319999235
+  ],
+  "roi": "017.jpg",
+  "numero": ""
+ },
+ {
+  "split": "train",
+  "group": "img__5_bus1_jpg",
+  "source": "data/route/train/images/00069_img__5_bus1_jpg.rf.371cf430cf07e862c7c4cf3df1136036.jpg",
+  "box": [
+   685.98500094,
+   153.300001145,
+   765.59499708,
+   227.220003855
+  ],
+  "roi": "018.jpg",
+  "numero": "500"
+ },
+ {
+  "split": "train",
+  "group": "img__5_bus2_jpg",
+  "source": "data/route/train/images/00072_img__5_bus2_jpg.rf.40c0d9954dda6db14996bbe23a2819b4.jpg",
+  "box": [
+   232.99500245000002,
+   166.06000295,
+   278.60499919,
+   228.92000649000002
+  ],
+  "roi": "019.jpg",
+  "numero": ""
+ },
+ {
+  "split": "train",
+  "group": "img__6_bus1_jpg",
+  "source": "data/route/train/images/00075_img__6_bus1_jpg.rf.a088f47837c98974a03380a3f5d79b38.jpg",
+  "box": [
+   370.28000194500004,
+   158.7599962,
+   418.439998995,
+   232.19999873999998
+  ],
+  "roi": "020.jpg",
+  "numero": ""
+ },
+ {
+  "split": "train",
+  "group": "img__9_bus1_jpg",
+  "source": "data/route/train/images/00081_img__9_bus1_jpg.rf.0cc1d91a10aa15a80758ccf33057da9c.jpg",
+  "box": [
+   594.099994915,
+   160.47999484000002,
+   690.5799975650001,
+   243.11999667999999
+  ],
+  "roi": "021.jpg",
+  "numero": ""
+ },
+ {
+  "split": "train",
+  "group": "v1train__WhatsApp-Image-2026-02-24-at-15-28-54-1-_jpeg_bus1_jpg",
+  "source": "data/route/train/images/00084_v1train__WhatsApp-Image-2026-02-24-at-15-28-54-1-_jpeg_bus1_jpg.rf.0803aedbbefd76014263eb2184a7acdb.jpg",
+  "box": [
+   104.91500039999998,
+   55.29499899999999,
+   125.52500184,
+   83.4449998
+  ],
+  "roi": "022.jpg",
+  "numero": "95"
+ },
+ {
+  "split": "train",
+  "group": "v1train__WhatsApp-Image-2026-02-24-at-15-28-55-1-_jpeg_bus1_jpg",
+  "source": "data/route/train/images/00090_v1train__WhatsApp-Image-2026-02-24-at-15-28-55-1-_jpeg_bus1_jpg.rf.3a017356cc5f104ae45f488f6aab754e.jpg",
+  "box": [
+   528.96499305,
+   88.809998535,
+   587.3749977899998,
+   168.210002785
+  ],
+  "roi": "023.jpg",
+  "numero": "95"
+ },
+ {
+  "split": "train",
+  "group": "v1train__WhatsApp-Image-2026-02-24-at-15-28-55_jpeg_bus1_jpg",
+  "source": "data/route/train/images/00105_v1train__WhatsApp-Image-2026-02-24-at-15-28-55_jpeg_bus1_jpg.rf.1ebeaa865f65c0fdaecc8a8e8e337791.jpg",
+  "box": [
+   279.61500036,
+   77.88999960000001,
+   322.7249982,
+   134.1299988
+  ],
+  "roi": "024.jpg",
+  "numero": "95"
+ },
+ {
+  "split": "train",
+  "group": "v1train__WhatsApp-Image-2026-02-24-at-15-28-57_jpeg_bus1_jpg",
+  "source": "data/route/train/images/00129_v1train__WhatsApp-Image-2026-02-24-at-15-28-57_jpeg_bus1_jpg.rf.94dbda0537e046cbf7255bf712f4c517.jpg",
+  "box": [
+   65.59500129,
+   42.530000920000006,
+   76.38500051000001,
+   55.71000028
+  ],
+  "roi": "025.jpg",
+  "numero": "95"
+ },
+ {
+  "split": "train",
+  "group": "v1train__WhatsApp-Image-2026-02-24-at-15-28-58-1-_jpeg_bus1_jpg",
+  "source": "data/route/train/images/00135_v1train__WhatsApp-Image-2026-02-24-at-15-28-58-1-_jpeg_bus1_jpg.rf.10fc169493d20323cc58eb8a5575aac4.jpg",
+  "box": [
+   213.789999,
+   119.6150018,
+   242.270001,
+   162.1650016
+  ],
+  "roi": "026.jpg",
+  "numero": "91"
+ },
+ {
+  "split": "train",
+  "group": "v1train__WhatsApp-Image-2026-02-24-at-15-28-58-2-_jpeg_bus1_jpg",
+  "source": "data/route/train/images/00144_v1train__WhatsApp-Image-2026-02-24-at-15-28-58-2-_jpeg_bus1_jpg.rf.56c95fa586c65ce623907dccd92d5c39.jpg",
+  "box": [
+   55.275000229999996,
+   62.33500003499999,
+   72.82500061,
+   76.604999625
+  ],
+  "roi": "027.jpg",
+  "numero": "505"
+ },
+ {
+  "split": "train",
+  "group": "v1train__WhatsApp-Image-2026-02-24-at-15-28-59-1-_jpeg_bus1_jpg",
+  "source": "data/route/train/images/00156_v1train__WhatsApp-Image-2026-02-24-at-15-28-59-1-_jpeg_bus1_jpg.rf.6e497962cf74b66066680e068157b2a2.jpg",
+  "box": [
+   96.14999955,
+   79.02500104,
+   113.80999904999999,
+   106.23499951999999
+  ],
+  "roi": "028.jpg",
+  "numero": "91"
+ },
+ {
+  "split": "train",
+  "group": "v1train__WhatsApp-Image-2026-02-24-at-15-28-59_jpeg_bus1_jpg",
+  "source": "data/route/train/images/00162_v1train__WhatsApp-Image-2026-02-24-at-15-28-59_jpeg_bus1_jpg.rf.16c323403d66e67f0d6eda3e30c3b970.jpg",
+  "box": [
+   130.76000112499997,
+   101.869998455,
+   151.820001195,
+   133.90999970500002
+  ],
+  "roi": "029.jpg",
+  "numero": "91"
+ },
+ {
+  "split": "train",
+  "group": "v1train__WhatsApp-Image-2026-02-24-at-15-29-00-1-_jpeg_bus1_jpg",
+  "source": "data/route/train/images/00168_v1train__WhatsApp-Image-2026-02-24-at-15-29-00-1-_jpeg_bus1_jpg.rf.110ceb96331f03a0276ebe8172eaaab9.jpg",
+  "box": [
+   357.53000156,
+   219.8050036,
+   467.99000004,
+   323.23499936
+  ],
+  "roi": "030.jpg",
+  "numero": "508"
+ },
+ {
+  "split": "train",
+  "group": "v1train__WhatsApp-Image-2026-02-24-at-15-29-00-2-_jpeg_bus1_jpg",
+  "source": "data/route/train/images/00177_v1train__WhatsApp-Image-2026-02-24-at-15-29-00-2-_jpeg_bus1_jpg.rf.303b6f32f1dcefae32b33fe50f545130.jpg",
+  "box": [
+   287.41500136499997,
+   101.70000168,
+   345.504999635,
+   176.7799995
+  ],
+  "roi": "031.jpg",
+  "numero": ""
+ },
+ {
+  "split": "train",
+  "group": "v1train__WhatsApp-Image-2026-02-24-at-15-29-01-1-_jpeg_bus1_jpg",
+  "source": "data/route/train/images/00189_v1train__WhatsApp-Image-2026-02-24-at-15-29-01-1-_jpeg_bus1_jpg.rf.026d03b67964b2d7d67cc45185fe888b.jpg",
+  "box": [
+   140.28499992000002,
+   168.7900032,
+   198.87499944,
+   217.39000191999997
+  ],
+  "roi": "032.jpg",
+  "numero": "508"
+ },
+ {
+  "split": "train",
+  "group": "v1train__WhatsApp-Image-2026-02-24-at-15-29-01_jpeg_bus1_jpg",
+  "source": "data/route/train/images/00207_v1train__WhatsApp-Image-2026-02-24-at-15-29-01_jpeg_bus1_jpg.rf.03e9e23f170a8cb65f593fb89d61d02f.jpg",
+  "box": [
+   135.399996625,
+   69.905000085,
+   178.95999907499998,
+   118.95499981500001
+  ],
+  "roi": "033.jpg",
+  "numero": ""
+ },
+ {
+  "split": "train",
+  "group": "v1train__WhatsApp-Image-2026-02-24-at-15-29-02-1-_jpeg_bus1_jpg",
+  "source": "data/route/train/images/00216_v1train__WhatsApp-Image-2026-02-24-at-15-29-02-1-_jpeg_bus1_jpg.rf.171a7d245d5b0c669f23b0f34acba88e.jpg",
+  "box": [
+   310.78000376999995,
+   103.220002245,
+   375.70000149,
+   194.26000543499998
+  ],
+  "roi": "034.jpg",
+  "numero": "95"
+ },
+ {
+  "split": "train",
+  "group": "v1train__WhatsApp-Image-2026-02-24-at-15-29-02_jpeg_bus1_jpg",
+  "source": "data/route/train/images/00228_v1train__WhatsApp-Image-2026-02-24-at-15-29-02_jpeg_bus1_jpg.rf.03dbf1dbce81b72f21cbb97ebdf2b257.jpg",
+  "box": [
+   687.4999956,
+   157.994997885,
+   772.4999961000001,
+   293.72500281500004
+  ],
+  "roi": "035.jpg",
+  "numero": "95"
+ },
+ {
+  "split": "train",
+  "group": "v1train__WhatsApp-Image-2026-02-24-at-15-29-03-1-_jpeg_bus2_jpg",
+  "source": "data/route/train/images/00234_v1train__WhatsApp-Image-2026-02-24-at-15-29-03-1-_jpeg_bus2_jpg.rf.2707e2a77022abc3e6feec2e327e8f6c.jpg",
+  "box": [
+   95.07000105000002,
+   53.279999620000005,
+   114.65000065,
+   87.19999827999999
+  ],
+  "roi": "036.jpg",
+  "numero": ""
+ },
+ {
+  "split": "train",
+  "group": "v1train__WhatsApp-Image-2026-02-24-at-15-29-03-3-_jpeg_bus1_jpg",
+  "source": "data/route/train/images/00249_v1train__WhatsApp-Image-2026-02-24-at-15-29-03-3-_jpeg_bus1_jpg.rf.3f18146f4858908c70e91927355f9b47.jpg",
+  "box": [
+   499.41500455,
+   124.28500248499999,
+   557.16500609,
+   246.315008815
+  ],
+  "roi": "037.jpg",
+  "numero": "5"
+ },
+ {
+  "split": "train",
+  "group": "v1train__WhatsApp-Image-2026-02-24-at-15-29-03_jpeg_bus1_jpg",
+  "source": "data/route/train/images/00255_v1train__WhatsApp-Image-2026-02-24-at-15-29-03_jpeg_bus1_jpg.rf.3a9abcdfa22235a5e4aef948bc67d877.jpg",
+  "box": [
+   726.9350060500001,
+   199.484993835,
+   782.34500479,
+   339.355000845
+  ],
+  "roi": "038.jpg",
+  "numero": "5"
+ },
+ {
+  "split": "train",
+  "group": "v1train__WhatsApp-Image-2026-02-24-at-15-29-04-1-_jpeg_bus1_jpg",
+  "source": "data/route/train/images/00264_v1train__WhatsApp-Image-2026-02-24-at-15-29-04-1-_jpeg_bus1_jpg.rf.27d2ee673bae35cb7401065d996506d1.jpg",
+  "box": [
+   519.51999675,
+   121.22000403999999,
+   583.57999521,
+   230.54000124
+  ],
+  "roi": "039.jpg",
+  "numero": ""
+ },
+ {
+  "split": "train",
+  "group": "v1train__WhatsApp-Image-2026-02-24-at-15-29-04-2-_jpeg_bus1_jpg",
+  "source": "data/route/train/images/00270_v1train__WhatsApp-Image-2026-02-24-at-15-29-04-2-_jpeg_bus1_jpg.rf.0beab6be9ac4f1e144253acd290fd260.jpg",
+  "box": [
+   151.19999882,
+   68.4299979,
+   178.04000106,
+   110.60999994
+  ],
+  "roi": "040.jpg",
+  "numero": ""
+ },
+ {
+  "split": "train",
+  "group": "v1train__WhatsApp-Image-2026-02-24-at-15-29-04_jpeg_bus1_jpg",
+  "source": "data/route/train/images/00276_v1train__WhatsApp-Image-2026-02-24-at-15-29-04_jpeg_bus1_jpg.rf.122e8810b6454b7c5d63fd36ac9a0e54.jpg",
+  "box": [
+   773.22999843,
+   152.115001365,
+   827.03000457,
+   282.74500783499997
+  ],
+  "roi": "041.jpg",
+  "numero": "5"
+ },
+ {
+  "split": "train",
+  "group": "v1train__WhatsApp-Image-2026-02-24-at-15-29-05-2-_jpeg_bus1_jpg",
+  "source": "data/route/train/images/00282_v1train__WhatsApp-Image-2026-02-24-at-15-29-05-2-_jpeg_bus1_jpg.rf.43da8806157f01bd23d8b40a66bb98c7.jpg",
+  "box": [
+   542.31000235,
+   102.74000077999999,
+   617.03000125,
+   198.0800001
+  ],
+  "roi": "042.jpg",
+  "numero": ""
+ },
+ {
+  "split": "train",
+  "group": "v1train__WhatsApp-Image-2026-02-24-at-15-29-05_jpeg_bus1_jpg",
+  "source": "data/route/train/images/00288_v1train__WhatsApp-Image-2026-02-24-at-15-29-05_jpeg_bus1_jpg.rf.0fb20cc4917dc218103d3ca8bd405a32.jpg",
+  "box": [
+   78.059999745,
+   44.3549992,
+   92.219999235,
+   67.9849992
+  ],
+  "roi": "043.jpg",
+  "numero": ""
+ },
+ {
+  "split": "train",
+  "group": "v1train__WhatsApp-Image-2026-02-24-at-15-29-06-1-_jpeg_bus1_jpg",
+  "source": "data/route/train/images/00294_v1train__WhatsApp-Image-2026-02-24-at-15-29-06-1-_jpeg_bus1_jpg.rf.2fb2c156e6deadb455a5d8e20b23fd10.jpg",
+  "box": [
+   149.53499846,
+   42.845002740000005,
+   214.24500002,
+   112.75500086000001
+  ],
+  "roi": "044.jpg",
+  "numero": ""
+ },
+ {
+  "split": "train",
+  "group": "v1valid__WhatsApp-Image-2026-02-24-at-15-28-55-2-_jpeg_bus1_jpg",
+  "source": "data/route/train/images/00324_v1valid__WhatsApp-Image-2026-02-24-at-15-28-55-2-_jpeg_bus1_jpg.rf.471f8fe8f64784da606f06c260cb4e72.jpg",
+  "box": [
+   271.23499755,
+   144.27000016,
+   335.54499561,
+   198.12999803999998
+  ],
+  "roi": "045.jpg",
+  "numero": "505"
+ },
+ {
+  "split": "train",
+  "group": "v1valid__WhatsApp-Image-2026-02-24-at-15-28-59_jpeg_bus1_jpg",
+  "source": "data/route/train/images/00342_v1valid__WhatsApp-Image-2026-02-24-at-15-28-59_jpeg_bus1_jpg.rf.0491acd83f1fa031962c13fcfa5bf538.jpg",
+  "box": [
+   134.62499895999997,
+   99.66500225000001,
+   155.87499704,
+   132.21500035
+  ],
+  "roi": "046.jpg",
+  "numero": "91"
+ },
+ {
+  "split": "train",
+  "group": "v1valid__WhatsApp-Image-2026-02-24-at-15-29-00_jpeg_bus1_jpg",
+  "source": "data/route/train/images/00348_v1valid__WhatsApp-Image-2026-02-24-at-15-29-00_jpeg_bus1_jpg.rf.4b03d40fc0bafe5dfab03b0066063134.jpg",
+  "box": [
+   161.28499725999998,
+   128.499998715,
+   220.29499708,
+   176.399996265
+  ],
+  "roi": "047.jpg",
+  "numero": "508"
+ },
+ {
+  "split": "train",
+  "group": "v1valid__WhatsApp-Image-2026-02-24-at-15-29-02-1-_jpeg_bus1_jpg",
+  "source": "data/route/train/images/00351_v1valid__WhatsApp-Image-2026-02-24-at-15-29-02-1-_jpeg_bus1_jpg.rf.132db81c6f932a0bb14b2c8ec2fc921b.jpg",
+  "box": [
+   301.99999845,
+   96.40499888000001,
+   371.99999559,
+   194.97499648000002
+  ],
+  "roi": "048.jpg",
+  "numero": "95"
+ },
+ {
+  "split": "train",
+  "group": "v1valid__WhatsApp-Image-2026-02-24-at-15-29-02_jpeg_bus1_jpg",
+  "source": "data/route/train/images/00354_v1valid__WhatsApp-Image-2026-02-24-at-15-29-02_jpeg_bus1_jpg.rf.081bb856aa7f52b10181015095fc21ac.jpg",
+  "box": [
+   684.1199995200001,
+   172.64500005,
+   759.76000272,
+   295.29500199
+  ],
+  "roi": "049.jpg",
+  "numero": "95"
+ },
+ {
+  "split": "train",
+  "group": "v1valid__WhatsApp-Image-2026-02-24-at-15-29-03-3-_jpeg_bus1_jpg",
+  "source": "data/route/train/images/00360_v1valid__WhatsApp-Image-2026-02-24-at-15-29-03-3-_jpeg_bus1_jpg.rf.2b52eefba1df46ef1e342e5574d4737f.jpg",
+  "box": [
+   499.26500605999996,
+   128.6550024,
+   552.31500178,
+   244.4049996
+  ],
+  "roi": "050.jpg",
+  "numero": "5"
+ },
+ {
+  "split": "train",
+  "group": "v1valid__WhatsApp-Image-2026-02-24-at-15-29-04-1-_jpeg_bus1_jpg",
+  "source": "data/route/train/images/00363_v1valid__WhatsApp-Image-2026-02-24-at-15-29-04-1-_jpeg_bus1_jpg.rf.361346d7a5ce607acd83c7bfcdfc34ba.jpg",
+  "box": [
+   517.61500241,
+   111.28499968499999,
+   637.54500139,
+   222.754995675
+  ],
+  "roi": "051.jpg",
+  "numero": ""
+ },
+ {
+  "split": "train",
+  "group": "v1valid__WhatsApp-Image-2026-02-24-at-15-29-04_jpeg_bus1_jpg",
+  "source": "data/route/train/images/00366_v1valid__WhatsApp-Image-2026-02-24-at-15-29-04_jpeg_bus1_jpg.rf.8a35f30ceb4929a61d7dc0f1da27e69a.jpg",
+  "box": [
+   770.4500000849999,
+   144.36500063999998,
+   825.6100066949999,
+   270.97500192
+  ],
+  "roi": "052.jpg",
+  "numero": "5"
+ },
+ {
+  "split": "train",
+  "group": "v1valid__WhatsApp-Image-2026-02-24-at-15-29-05-2-_jpeg_bus1_jpg",
+  "source": "data/route/train/images/00369_v1valid__WhatsApp-Image-2026-02-24-at-15-29-05-2-_jpeg_bus1_jpg.rf.3ec42856cb61d2c0a3b33e4bbd28054b.jpg",
+  "box": [
+   526.195006665,
+   110.04999904499999,
+   604.865004275,
+   208.409996775
+  ],
+  "roi": "053.jpg",
+  "numero": ""
+ },
+ {
+  "split": "train",
+  "group": "vid__vid_bus2_f0060_bus1_jpg",
+  "source": "data/route/train/images/00378_vid__vid_bus2_f0060_bus1_jpg.rf.91c4ca6a6ca12d9a6d0e15dca081a901.jpg",
+  "box": [
+   214.15499687000002,
+   57.56999884999999,
+   273.04499873000003,
+   99.80999665
+  ],
+  "roi": "054.jpg",
+  "numero": ""
+ },
+ {
+  "split": "train",
+  "group": "vid__vid_bus3_f0000_bus1_jpg",
+  "source": "data/route/train/images/00384_vid__vid_bus3_f0000_bus1_jpg.rf.4db46b8d2dd46074b98de732a97a72b4.jpg",
+  "box": [
+   125.289999585,
+   51.28999929,
+   145.40999841500002,
+   72.50999847
+  ],
+  "roi": "055.jpg",
+  "numero": ""
+ },
+ {
+  "split": "train",
+  "group": "vid__vid_bus3_f0180_bus1_jpg",
+  "source": "data/route/train/images/00393_vid__vid_bus3_f0180_bus1_jpg.rf.54cbb68c57650718933d8b42f4511bc9.jpg",
+  "box": [
+   309.69000220000004,
+   80.32000382500001,
+   371.3699986,
+   136.540001875
+  ],
+  "roi": "056.jpg",
+  "numero": ""
+ },
+ {
+  "split": "train",
+  "group": "vid__vid_bus4_f0000_bus1_jpg",
+  "source": "data/route/train/images/00396_vid__vid_bus4_f0000_bus1_jpg.rf.346da29c07c17f3e8391c41abf645f1f.jpg",
+  "box": [
+   110.0200009,
+   69.974999225,
+   132.12000046,
+   88.34499811500001
+  ],
+  "roi": "057.jpg",
+  "numero": "505"
+ },
+ {
+  "split": "train",
+  "group": "vid__vid_bus4_f0060_bus1_jpg",
+  "source": "data/route/train/images/00399_vid__vid_bus4_f0060_bus1_jpg.rf.0c8429c6cffc65f8c3547bb53b333fc6.jpg",
+  "box": [
+   373.73499464,
+   164.70500269500002,
+   445.70499775999997,
+   224.79499852499998
+  ],
+  "roi": "058.jpg",
+  "numero": "505"
+ },
+ {
+  "split": "train",
+  "group": "vid__vid_bus5_f0000_bus2_jpg",
+  "source": "data/route/train/images/00402_vid__vid_bus5_f0000_bus2_jpg.rf.10f9fda64681e99d185adb596b759362.jpg",
+  "box": [
+   104.43999884499999,
+   74.55999858999999,
+   128.99999937500002,
+   96.45999937
+  ],
+  "roi": "059.jpg",
+  "numero": "505"
+ },
+ {
+  "split": "train",
+  "group": "vid__vid_bus5_f0060_bus2_jpg",
+  "source": "data/route/train/images/00405_vid__vid_bus5_f0060_bus2_jpg.rf.a81b249efafee99ef97b3a262c4b0da6.jpg",
+  "box": [
+   111.29499969000001,
+   72.74000067,
+   133.78499895,
+   92.38000009
+  ],
+  "roi": "060.jpg",
+  "numero": "505"
+ },
+ {
+  "split": "train",
+  "group": "vid__vid_bus5_f0120_bus2_jpg",
+  "source": "data/route/train/images/00408_vid__vid_bus5_f0120_bus2_jpg.rf.06dad8915bc14a7f96b16cadc1b5badc.jpg",
+  "box": [
+   134.0699984,
+   73.650001475,
+   157.17000000000002,
+   94.370000165
+  ],
+  "roi": "061.jpg",
+  "numero": "505"
+ },
+ {
+  "split": "train",
+  "group": "vid__vid_bus5_f0180_bus2_jpg",
+  "source": "data/route/train/images/00411_vid__vid_bus5_f0180_bus2_jpg.rf.0c0c8e43395409cc586c1c0116f55fb4.jpg",
+  "box": [
+   105.455001,
+   75.13000168,
+   128.645001,
+   94.6500012
+  ],
+  "roi": "062.jpg",
+  "numero": "505"
+ },
+ {
+  "split": "train",
+  "group": "vid__vid_bus5_f0240_bus2_jpg",
+  "source": "data/route/train/images/00414_vid__vid_bus5_f0240_bus2_jpg.rf.30fa4b97a723580ac68a2b441e11685f.jpg",
+  "box": [
+   145.519999065,
+   84.005000325,
+   174.319999455,
+   106.27499967499999
+  ],
+  "roi": "063.jpg",
+  "numero": "505"
+ },
+ {
+  "split": "train",
+  "group": "vid__vid_bus5_f0300_bus1_jpg",
+  "source": "data/route/train/images/00417_vid__vid_bus5_f0300_bus1_jpg.rf.501504ff682d80fe0308f409c9ceced3.jpg",
+  "box": [
+   181.3599984,
+   86.81000113500001,
+   208.81999776,
+   111.030000445
+  ],
+  "roi": "064.jpg",
+  "numero": "505"
+ },
+ {
+  "split": "train",
+  "group": "vid__vid_bus5_f0360_bus1_jpg",
+  "source": "data/route/train/images/00420_vid__vid_bus5_f0360_bus1_jpg.rf.41fec92f0317dd3219f65651fe75b177.jpg",
+  "box": [
+   162.89999874,
+   91.14499965499999,
+   196.75999818,
+   120.915001025
+  ],
+  "roi": "065.jpg",
+  "numero": "505"
+ },
+ {
+  "split": "train",
+  "group": "vid__vid_bus5_f0420_bus1_jpg",
+  "source": "data/route/train/images/00423_vid__vid_bus5_f0420_bus1_jpg.rf.1a1cd38146a1d550dc393b50c84ec00b.jpg",
+  "box": [
+   492.66999681,
+   136.86500279999998,
+   537.9899971499999,
+   184.17500280000002
+  ],
+  "roi": "066.jpg",
+  "numero": ""
+ },
+ {
+  "split": "train",
+  "group": "vid__vid_bus6_f0714_bus1_jpg",
+  "source": "data/route/train/images/00426_vid__vid_bus6_f0714_bus1_jpg.rf.3320996da7a2ec4418a6177be0bd3362.jpg",
+  "box": [
+   145.36500074,
+   48.254999070000004,
+   161.65500038,
+   65.06499885
+  ],
+  "roi": "067.jpg",
+  "numero": "192"
+ },
+ {
+  "split": "train",
+  "group": "vid__vid_bus6_f0833_bus1_jpg",
+  "source": "data/route/train/images/00429_vid__vid_bus6_f0833_bus1_jpg.rf.597bf096787a33055c98a3bcf83faf96.jpg",
+  "box": [
+   517.4749987150001,
+   64.94500056000001,
+   556.505002105,
+   104.33499911999999
+  ],
+  "roi": "068.jpg",
+  "numero": "192"
+ },
+ {
+  "split": "train",
+  "group": "vid__vid_bus7_f0060_bus1_jpg",
+  "source": "data/route/train/images/00432_vid__vid_bus7_f0060_bus1_jpg.rf.55bcdeb64903cbfc2e7549068ba44243.jpg",
+  "box": [
+   46.685000880000004,
+   43.125,
+   58.975000560000005,
+   60.255
+  ],
+  "roi": "069.jpg",
+  "numero": ""
+ },
+ {
+  "split": "train",
+  "group": "vid__vid_bus8_f0120_bus1_jpg",
+  "source": "data/route/train/images/00435_vid__vid_bus8_f0120_bus1_jpg.rf.16b4ae08e4740e19bc7f632efc75644c.jpg",
+  "box": [
+   166.92500132,
+   79.38000063,
+   199.23500156,
+   106.50000213000001
+  ],
+  "roi": "070.jpg",
+  "numero": "531"
+ },
+ {
+  "split": "train",
+  "group": "vid__vid_bus8_f0240_bus1_jpg",
+  "source": "data/route/train/images/00438_vid__vid_bus8_f0240_bus1_jpg.rf.57d6afd66de98d40622f20a861830ac5.jpg",
+  "box": [
+   411.94500049000004,
+   128.084997325,
+   444.97500371,
+   159.614999315
+  ],
+  "roi": "071.jpg",
+  "numero": "531"
+ },
+ {
+  "split": "train",
+  "group": "vid__vid_bus_f0119_bus1_jpg",
+  "source": "data/route/train/images/00444_vid__vid_bus_f0119_bus1_jpg.rf.1656e1a8c02d41eed6ca5c6345e09147.jpg",
+  "box": [
+   36.875000785,
+   30.725000319999996,
+   44.34500031499999,
+   41.515000959999995
+  ],
+  "roi": "072.jpg",
+  "numero": ""
+ },
+ {
+  "split": "train",
+  "group": "vid__vid_bus_f0476_bus1_jpg",
+  "source": "data/route/train/images/00447_vid__vid_bus_f0476_bus1_jpg.rf.170064189d54bd97cd7d680b48f5055b.jpg",
+  "box": [
+   63.09999937500001,
+   38.68000051,
+   71.939999125,
+   55.30000005
+  ],
+  "roi": "073.jpg",
+  "numero": ""
+ },
+ {
+  "split": "train",
+  "group": "vid__vid_bus_f0595_bus1_jpg",
+  "source": "data/route/train/images/00450_vid__vid_bus_f0595_bus1_jpg.rf.10689ad0d58b5988763c4ddba912635c.jpg",
+  "box": [
+   90.53000101,
+   41.16000033,
+   104.52999983000001,
+   62.67999963
+  ],
+  "roi": "074.jpg",
+  "numero": ""
+ },
+ {
+  "split": "train",
+  "group": "vid__vid_bus_f0714_bus1_jpg",
+  "source": "data/route/train/images/00453_vid__vid_bus_f0714_bus1_jpg.rf.2163f132b3257904a877acb6912ba762.jpg",
+  "box": [
+   209.75500019999998,
+   48.71500084,
+   226.20500116,
+   78.5650019
+  ],
+  "roi": "075.jpg",
+  "numero": ""
+ },
+ {
+  "split": "val",
+  "group": "img__11_bus1_jpg",
+  "source": "data/route/val/images/00003_img__11_bus1_jpg.rf.2f131c08ceb03a9a6eb14953e42384d9.jpg",
+  "box": [
+   947.3100084,
+   187.51000975000002,
+   1068.1300008,
+   320.27000312999996
+  ],
+  "roi": "076.jpg",
+  "numero": ""
+ },
+ {
+  "split": "val",
+  "group": "img__19_bus1_jpg",
+  "source": "data/route/val/images/00027_img__19_bus1_jpg.rf.361764edde8ddb3a971e67669db07859.jpg",
+  "box": [
+   95.15000261,
+   47.74500115,
+   131.37000085,
+   71.39500025000001
+  ],
+  "roi": "077.jpg",
+  "numero": ""
+ },
+ {
+  "split": "val",
+  "group": "img__2_bus2_jpg",
+  "source": "data/route/val/images/00045_img__2_bus2_jpg.rf.401114a2e533de534209de2b40438d27.jpg",
+  "box": [
+   0.33499951999999994,
+   113.40499894500002,
+   33.48500288,
+   167.515000715
+  ],
+  "roi": "078.jpg",
+  "numero": "46"
+ },
+ {
+  "split": "val",
+  "group": "img__2_bus2_jpg",
+  "source": "data/route/val/images/00045_img__2_bus2_jpg.rf.401114a2e533de534209de2b40438d27.jpg",
+  "box": [
+   566.48499898,
+   94.43000256500001,
+   579.99500054,
+   129.590001315
+  ],
+  "roi": "079.jpg",
+  "numero": ""
+ },
+ {
+  "split": "val",
+  "group": "img__6_bus3_jpg",
+  "source": "data/route/val/images/00078_img__6_bus3_jpg.rf.613d2f341ef214988f06cc5ea17faded.jpg",
+  "box": [
+   758.404999515,
+   159.88499779999998,
+   829.7749979849999,
+   232.7749964
+  ],
+  "roi": "080.jpg",
+  "numero": "500"
+ },
+ {
+  "split": "val",
+  "group": "v1train__WhatsApp-Image-2026-02-24-at-15-28-55-2-_jpeg_bus1_jpg",
+  "source": "data/route/val/images/00099_v1train__WhatsApp-Image-2026-02-24-at-15-28-55-2-_jpeg_bus1_jpg.rf.06af86bcb0d6672c363730366d4508a1.jpg",
+  "box": [
+   271.065001515,
+   147.82999822,
+   335.49500188499997,
+   202.66999866
+  ],
+  "roi": "081.jpg",
+  "numero": "505"
+ },
+ {
+  "split": "val",
+  "group": "v1train__WhatsApp-Image-2026-02-24-at-15-28-56_jpeg_bus1_jpg",
+  "source": "data/route/val/images/00114_v1train__WhatsApp-Image-2026-02-24-at-15-28-56_jpeg_bus1_jpg.rf.30a0a1766a0004d9499535e8c5c9c75e.jpg",
+  "box": [
+   60.375,
+   34.27499907999999,
+   68.76499980000001,
+   45.36499964
+  ],
+  "roi": "082.jpg",
+  "numero": "95"
+ },
+ {
+  "split": "val",
+  "group": "v1train__WhatsApp-Image-2026-02-24-at-15-29-01-2-_jpeg_bus1_jpg",
+  "source": "data/route/val/images/00198_v1train__WhatsApp-Image-2026-02-24-at-15-29-01-2-_jpeg_bus1_jpg.rf.0bb632f5801a8c8411e2ca730c8fe2c0.jpg",
+  "box": [
+   103.05499994000002,
+   105.66500017500002,
+   140.48499806,
+   137.934998505
+  ],
+  "roi": "083.jpg",
+  "numero": "508"
+ },
+ {
+  "split": "val",
+  "group": "v1train__WhatsApp-Image-2026-02-24-at-15-29-06-2-_jpeg_bus1_jpg",
+  "source": "data/route/val/images/00303_v1train__WhatsApp-Image-2026-02-24-at-15-29-06-2-_jpeg_bus1_jpg.rf.1bb13a2bfe4a7ca03be2dc218e251385.jpg",
+  "box": [
+   70.67999941,
+   30.784999499999998,
+   92.57999985,
+   49.9549995
+  ],
+  "roi": "084.jpg",
+  "numero": ""
+ },
+ {
+  "split": "val",
+  "group": "v1train__WhatsApp-Image-2026-02-24-at-15-29-07_jpeg_bus1_jpg",
+  "source": "data/route/val/images/00312_v1train__WhatsApp-Image-2026-02-24-at-15-29-07_jpeg_bus1_jpg.rf.14fd4e71b0b07d2cfcf4d880dd4c814b.jpg",
+  "box": [
+   272.51999964,
+   82.250001,
+   325.17999612,
+   142.1700012
+  ],
+  "roi": "085.jpg",
+  "numero": ""
+ },
+ {
+  "split": "val",
+  "group": "v1valid__WhatsApp-Image-2026-02-24-at-15-28-57-1-_jpeg_bus1_jpg",
+  "source": "data/route/val/images/00327_v1valid__WhatsApp-Image-2026-02-24-at-15-28-57-1-_jpeg_bus1_jpg.rf.404caa4d5ce942241af2c15186e40220.jpg",
+  "box": [
+   143.47499994,
+   129.52500001500002,
+   189.00500022,
+   167.59499754499998
+  ],
+  "roi": "086.jpg",
+  "numero": "505"
+ },
+ {
+  "split": "val",
+  "group": "v1valid__WhatsApp-Image-2026-02-24-at-15-28-58-2-_jpeg_bus1_jpg",
+  "source": "data/route/val/images/00333_v1valid__WhatsApp-Image-2026-02-24-at-15-28-58-2-_jpeg_bus1_jpg.rf.2230d7dbaeccbdf101b904a5992dd432.jpg",
+  "box": [
+   50.045000394999995,
+   67.1550006,
+   66.31499990500001,
+   82.0250016
+  ],
+  "roi": "087.jpg",
+  "numero": "505"
+ },
+ {
+  "split": "val",
+  "group": "v1valid__WhatsApp-Image-2026-02-24-at-15-28-59-1-_jpeg_bus1_jpg",
+  "source": "data/route/val/images/00339_v1valid__WhatsApp-Image-2026-02-24-at-15-28-59-1-_jpeg_bus1_jpg.rf.29439f15cac48dbd4f378c0dc33e7116.jpg",
+  "box": [
+   101.54499900000002,
+   77.63999906,
+   119.595,
+   107.26000006000001
+  ],
+  "roi": "088.jpg",
+  "numero": "91"
+ },
+ {
+  "split": "val",
+  "group": "vid__vid_bus3_f0060_bus1_jpg",
+  "source": "data/route/val/images/00387_vid__vid_bus3_f0060_bus1_jpg.rf.112c19dfea97da07627659978be15972.jpg",
+  "box": [
+   150.61499895,
+   61.32999871999999,
+   167.48499995,
+   88.10999968
+  ],
+  "roi": "089.jpg",
+  "numero": ""
+ },
+ {
+  "split": "val",
+  "group": "vid__vid_bus3_f0120_bus1_jpg",
+  "source": "data/route/val/images/00390_vid__vid_bus3_f0120_bus1_jpg.rf.2e26d7fe6003462bf9aa9ec272cc199a.jpg",
+  "box": [
+   216.219997695,
+   62.420000925,
+   237.84000022499998,
+   100.700000075
+  ],
+  "roi": "090.jpg",
+  "numero": ""
+ },
+ {
+  "split": "val",
+  "group": "vid__vid_bus9_f0300_bus1_jpg",
+  "source": "data/route/val/images/00441_vid__vid_bus9_f0300_bus1_jpg.rf.7ca4f2e4a8ea1006e3e49f2dcb3f160a.jpg",
+  "box": [
+   149.09999866500002,
+   82.95499924999999,
+   177.959998135,
+   107.82499791
+  ],
+  "roi": "091.jpg",
+  "numero": "509"
+ },
+ {
+  "split": "val",
+  "group": "vid__vid_bus_f0833_bus1_jpg",
+  "source": "data/route/val/images/00456_vid__vid_bus_f0833_bus1_jpg.rf.13a805586a15ff7b74a68fa2973d830f.jpg",
+  "box": [
+   695.0500008000001,
+   68.66500022,
+   748.32999978,
+   140.11500334000002
+  ],
+  "roi": "092.jpg",
+  "numero": ""
+ }
+]

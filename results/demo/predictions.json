@@ -1,0 +1,114 @@
+[
+  {
+    "detections": [
+      {
+        "task": "transport",
+        "label": "Tram",
+        "confidence": 0.8267144560813904,
+        "box": [
+          89.25306701660156,
+          133.7843017578125,
+          497.58740234375,
+          568.1268310546875
+        ],
+        "text": [],
+        "route_candidates": [],
+        "stop_name": null
+      }
+    ],
+    "seconds": 0.14617939300001126,
+    "ocr_enabled": true,
+    "source": "data/transport/test/images/00011_2_jpg.rf.38e7e52544e40908000872fae36202da.jpg"
+  },
+  {
+    "detections": [
+      {
+        "task": "transport",
+        "label": "Bus",
+        "confidence": 0.9869756698608398,
+        "box": [
+          0.0,
+          2.588073492050171,
+          1506.0,
+          1514.0277099609375
+        ],
+        "text": [],
+        "route_candidates": [],
+        "stop_name": null
+      }
+    ],
+    "seconds": 0.07934951800007184,
+    "ocr_enabled": true,
+    "source": "data/route/test/images/00024_img__18_bus1_jpg.rf.95ea8a6f5a6ee3480eb575fede88e009.jpg"
+  },
+  {
+    "detections": [
+      {
+        "task": "stop",
+        "label": "bus-stop",
+        "confidence": 0.9797376990318298,
+        "box": [
+          0.52886962890625,
+          0.0,
+          581.3145751953125,
+          636.9601440429688
+        ],
+        "text": [
+          {
+            "text": "#xio",
+            "confidence": 0.14988389611244202
+          }
+        ],
+        "route_candidates": [],
+        "stop_name": null,
+        "visible_stop_text": ""
+      }
+    ],
+    "seconds": 8.906855729999961,
+    "ocr_enabled": true,
+    "source": "data/stop/test/images/00005_-_202305222200232_jpg.rf.2919a142eb4796ca6beb39b820638073.jpg"
+  },
+  {
+    "detections": [
+      {
+        "task": "transport",
+        "label": "Bus",
+        "confidence": 0.9921830296516418,
+        "box": [
+          15.330041885375977,
+          8.55234146118164,
+          507.6562194824219,
+          537.036865234375
+        ],
+        "text": [],
+        "route_candidates": [],
+        "stop_name": null
+      },
+      {
+        "task": "route",
+        "label": "LED-Panel",
+        "confidence": 0.926365077495575,
+        "box": [
+          148.59425354003906,
+          124.28607177734375,
+          195.04441833496094,
+          162.25369262695312
+        ],
+        "text": [
+          {
+            "text": "505]",
+            "confidence": 0.8156365156173706
+          }
+        ],
+        "route_candidates": [
+          "505"
+        ],
+        "stop_name": null,
+        "vehicle_index": 0
+      }
+    ],
+    "seconds": 0.17241684000009627,
+    "ocr_enabled": true,
+    "source": "data/route/test/images/00123_v1train__WhatsApp-Image-2026-02-24-at-15-28-57-1-_jpeg_bus1_jpg.rf.24b65b9d2b6bee09f2cd8169571a4f1b.jpg"
+  }
+]

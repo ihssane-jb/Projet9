@@ -1,0 +1,919 @@
+[
+  {
+    "image": "train/images/00000_-_202305222200123_jpg.rf.ac406314709f7c6e73800de3c6473292.jpg",
+    "source": "BusStop.v1i.yolov8\\test\\images\\-_202305222200123_jpg.rf.ac406314709f7c6e73800de3c6473292.jpg",
+    "group": "-_202305222200123_jpg",
+    "sha256": "614a12f183c4f64f2e134b17a1b9bc9544dfe4db5cc5edff5d17e1c79da39952",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00001_-_202305222200134_jpg.rf.be8b88beecf40e54008c3bbcf051b20a.jpg",
+    "source": "BusStop.v1i.yolov8\\test\\images\\-_202305222200134_jpg.rf.be8b88beecf40e54008c3bbcf051b20a.jpg",
+    "group": "-_202305222200134_jpg",
+    "sha256": "a8fcf5019722cc1c68acf431391df0fbcc901a873a530895ad6b30b4ff03dec6",
+    "split": "train"
+  },
+  {
+    "image": "val/images/00002_-_202305222200172_jpg.rf.151a1c4af30532ae2c6b6bfacc4c3c06.jpg",
+    "source": "BusStop.v1i.yolov8\\test\\images\\-_202305222200172_jpg.rf.151a1c4af30532ae2c6b6bfacc4c3c06.jpg",
+    "group": "-_202305222200172_jpg",
+    "sha256": "ce1f6dbddafff9cb512085743d31a4699469522c97353adcf12c71d68c1d8687",
+    "split": "val"
+  },
+  {
+    "image": "val/images/00003_-_202305222200204_jpg.rf.b812eb3105f737b1ec87f79622d75a69.jpg",
+    "source": "BusStop.v1i.yolov8\\test\\images\\-_202305222200204_jpg.rf.b812eb3105f737b1ec87f79622d75a69.jpg",
+    "group": "-_202305222200204_jpg",
+    "sha256": "fa76d75f398f45d4b65122199b6e452f684872c9fa5a57b18cde8de59440d41d",
+    "split": "val"
+  },
+  {
+    "image": "train/images/00004_-_202305222200212_jpg.rf.206f0d7d67f6e10694f3409a352e8486.jpg",
+    "source": "BusStop.v1i.yolov8\\test\\images\\-_202305222200212_jpg.rf.206f0d7d67f6e10694f3409a352e8486.jpg",
+    "group": "-_202305222200212_jpg",
+    "sha256": "662fa6678d9dd3d7c381371a05e2298a21c09774fe8b2272ed2d9fe118cc0881",
+    "split": "train"
+  },
+  {
+    "image": "test/images/00005_-_202305222200232_jpg.rf.2919a142eb4796ca6beb39b820638073.jpg",
+    "source": "BusStop.v1i.yolov8\\test\\images\\-_202305222200232_jpg.rf.2919a142eb4796ca6beb39b820638073.jpg",
+    "group": "-_202305222200232_jpg",
+    "sha256": "7a96475d6f2b6b42db54b2672d763d297d720bf52e40e2c48e1355851ebcb8ac",
+    "split": "test"
+  },
+  {
+    "image": "train/images/00006_-_20230522220111_jpg.rf.7e59059f0a05901fab4db20e6be049b2.jpg",
+    "source": "BusStop.v1i.yolov8\\test\\images\\-_20230522220111_jpg.rf.7e59059f0a05901fab4db20e6be049b2.jpg",
+    "group": "-_20230522220111_jpg",
+    "sha256": "d2cdd28925d82737c2a5cd9baa4224c03018dc6d3df2d0311effa9ad392e8513",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00007_-_20230522220236_jpg.rf.8475bbb783a5575f78c2991dcdbfee88.jpg",
+    "source": "BusStop.v1i.yolov8\\test\\images\\-_20230522220236_jpg.rf.8475bbb783a5575f78c2991dcdbfee88.jpg",
+    "group": "-_20230522220236_jpg",
+    "sha256": "f7eab3a0d756be1f6b7c0c8c854c486c68b9a3ba73c3a51933c5223711e508f8",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00008_-_20230522220245_jpg.rf.4c3c2185175735b2bd530203552ad45e.jpg",
+    "source": "BusStop.v1i.yolov8\\test\\images\\-_20230522220245_jpg.rf.4c3c2185175735b2bd530203552ad45e.jpg",
+    "group": "-_20230522220245_jpg",
+    "sha256": "9d0246b588149e395cc3a0b9c3c2c54fac1a5e4ae62808a40cb87a45ef49f3ab",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00009_-_20230522220319_jpg.rf.311ca724c9ace6363de79364f4a10a3c.jpg",
+    "source": "BusStop.v1i.yolov8\\test\\images\\-_20230522220319_jpg.rf.311ca724c9ace6363de79364f4a10a3c.jpg",
+    "group": "-_20230522220319_jpg",
+    "sha256": "08d5424d486b155f4e7f44a2685f1e144d3e209055262b82ec8d3fc7880c67d2",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00010_-_20230522220327_jpg.rf.9cf1d769687ad4f0ebf43578eb0904e5.jpg",
+    "source": "BusStop.v1i.yolov8\\test\\images\\-_20230522220327_jpg.rf.9cf1d769687ad4f0ebf43578eb0904e5.jpg",
+    "group": "-_20230522220327_jpg",
+    "sha256": "de6606d73650d0d0906b82fd2dfb3a8874b7c32bf7c1fc1ca53922bc81b8286e",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00011_-_20230522220340_jpg.rf.55bdd659f9df0311802007c4d41cbc44.jpg",
+    "source": "BusStop.v1i.yolov8\\test\\images\\-_20230522220340_jpg.rf.55bdd659f9df0311802007c4d41cbc44.jpg",
+    "group": "-_20230522220340_jpg",
+    "sha256": "7e8b1bc34ea630d645b49ea98f5e8a9238214ee7aee75d8ef6e56ca139023263",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00012_-_20230522220343_jpg.rf.1cfe793054247f297d12a9d617815db1.jpg",
+    "source": "BusStop.v1i.yolov8\\test\\images\\-_20230522220343_jpg.rf.1cfe793054247f297d12a9d617815db1.jpg",
+    "group": "-_20230522220343_jpg",
+    "sha256": "22dca8f396babe452783a047193664a687dbf43ffc60b02b5d42218016061ce7",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00013_-_202305222200111_jpg.rf.581ff545d3653ec8361a33538deee8d5.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_202305222200111_jpg.rf.581ff545d3653ec8361a33538deee8d5.jpg",
+    "group": "-_202305222200111_jpg",
+    "sha256": "4a05877625ab4bdd8b885a9cc4e79a790de70915ad1a75ddf0a82ce7f2a30f42",
+    "split": "train"
+  },
+  {
+    "image": "test/images/00014_-_20230522220011_jpg.rf.a78baee07eb78d4cd75f16e0767373e7.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_20230522220011_jpg.rf.a78baee07eb78d4cd75f16e0767373e7.jpg",
+    "group": "-_20230522220011_jpg",
+    "sha256": "2084d787fcf7533b78799b1491172d255d191beb7425fdfa1b9dfbfb33e94caf",
+    "split": "test"
+  },
+  {
+    "image": "train/images/00015_-_202305222200121_jpg.rf.99d587e0f4802809864774d208743734.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_202305222200121_jpg.rf.99d587e0f4802809864774d208743734.jpg",
+    "group": "-_202305222200121_jpg",
+    "sha256": "528e7a2592183689b810c5ba37beffdab58cf53efd8d6291d55b191a3c86dc72",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00016_-_20230522220012_jpg.rf.e21b594f7d2727b6465f8fb72240bccc.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_20230522220012_jpg.rf.e21b594f7d2727b6465f8fb72240bccc.jpg",
+    "group": "-_20230522220012_jpg",
+    "sha256": "89d71d8f5a1d113e4e8e923e6cbac486ed1936c59c6143ef1e3ba3d8d1b143d2",
+    "split": "train"
+  },
+  {
+    "image": "val/images/00017_-_202305222200133_jpg.rf.bb022596f3f525610678be0c2d295509.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_202305222200133_jpg.rf.bb022596f3f525610678be0c2d295509.jpg",
+    "group": "-_202305222200133_jpg",
+    "sha256": "770b519ec8cf3f1a83a310305a77596e8e66168c611dd9ee1ede16513118805f",
+    "split": "val"
+  },
+  {
+    "image": "train/images/00018_-_20230522220013_jpg.rf.461e750eace21020b1ee1c445e99094f.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_20230522220013_jpg.rf.461e750eace21020b1ee1c445e99094f.jpg",
+    "group": "-_20230522220013_jpg",
+    "sha256": "b097910bf2762a09210901b2b3ffd30a724ca307114d9adb1edeafe46a78b7c8",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00019_-_202305222200141_jpg.rf.466cf3811e658f551fcec072372b8f1b.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_202305222200141_jpg.rf.466cf3811e658f551fcec072372b8f1b.jpg",
+    "group": "-_202305222200141_jpg",
+    "sha256": "57b8f4c20eb30ad7fc44b3b4986a00c36ca08bd601d604a6432595d95c4e395e",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00020_-_202305222200142_jpg.rf.9311d1327e7307634b0b41fb11744097.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_202305222200142_jpg.rf.9311d1327e7307634b0b41fb11744097.jpg",
+    "group": "-_202305222200142_jpg",
+    "sha256": "876aff6405fd42d8cb74d3b13dd0ff1b604d52c757c88d8a978115a2404ad5d0",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00021_-_202305222200151_jpg.rf.1bdc83a8dcee3b31e12c9f98b06d9e59.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_202305222200151_jpg.rf.1bdc83a8dcee3b31e12c9f98b06d9e59.jpg",
+    "group": "-_202305222200151_jpg",
+    "sha256": "1bef27e084d62aff9bf57e68b7f02a1ae6eff763134ec6fd88db1551417fdacb",
+    "split": "train"
+  },
+  {
+    "image": "test/images/00022_-_202305222200152_jpg.rf.29dfaba5a1f96f143a31bfbc741edc0a.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_202305222200152_jpg.rf.29dfaba5a1f96f143a31bfbc741edc0a.jpg",
+    "group": "-_202305222200152_jpg",
+    "sha256": "c6a41a6de561d82b67c1f773e57bf1febd9d6fff313d7637df80d336cde7fb61",
+    "split": "test"
+  },
+  {
+    "image": "train/images/00023_-_202305222200153_jpg.rf.f2ae68120f0ea0c2b1e345881b05ea8f.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_202305222200153_jpg.rf.f2ae68120f0ea0c2b1e345881b05ea8f.jpg",
+    "group": "-_202305222200153_jpg",
+    "sha256": "d2f84bb7d4d04a9f9ba3835b0c4891255b1bfb400bcd23c344975aafaf8b489e",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00024_-_20230522220015_jpg.rf.8a8745a01acd0d921f14537b0184fcdf.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_20230522220015_jpg.rf.8a8745a01acd0d921f14537b0184fcdf.jpg",
+    "group": "-_20230522220015_jpg",
+    "sha256": "94cb0aa3772e68d96e4e27ed3c03d5dffaa03aa80a333eca8e67eeb9e5663f78",
+    "split": "train"
+  },
+  {
+    "image": "val/images/00025_-_202305222200161_jpg.rf.eec3ac3a10d55209d8384132a639b915.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_202305222200161_jpg.rf.eec3ac3a10d55209d8384132a639b915.jpg",
+    "group": "-_202305222200161_jpg",
+    "sha256": "f8a863b9d3a0af585566f475ab734de9e5ad741ba2b1e7be22dd32f41684d30d",
+    "split": "val"
+  },
+  {
+    "image": "train/images/00026_-_202305222200163_jpg.rf.c2c78f16115075306bbf94a1bdfef99a.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_202305222200163_jpg.rf.c2c78f16115075306bbf94a1bdfef99a.jpg",
+    "group": "-_202305222200163_jpg",
+    "sha256": "cd9b6792c9fe6b30b0603a84cf1f09f5564ddbadbe045cfeabe9b732108f6a1d",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00027_-_20230522220016_jpg.rf.72e73e4560fbd3b33bbe58ef2a3068b2.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_20230522220016_jpg.rf.72e73e4560fbd3b33bbe58ef2a3068b2.jpg",
+    "group": "-_20230522220016_jpg",
+    "sha256": "cfda264e0e2fabd31ba3e327bf8bcea37d7d4732b8a2f7b71c4f2f40509a3f68",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00028_-_202305222200171_jpg.rf.dffeab456ccdd32b4857b95ed7cd1c98.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_202305222200171_jpg.rf.dffeab456ccdd32b4857b95ed7cd1c98.jpg",
+    "group": "-_202305222200171_jpg",
+    "sha256": "e83900a32f1be63cba43f5576580015bb894e969ff6b13a72d9826053e881b49",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00029_-_20230522220017_jpg.rf.e5d9c193b2873a6de9652a53672c8736.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_20230522220017_jpg.rf.e5d9c193b2873a6de9652a53672c8736.jpg",
+    "group": "-_20230522220017_jpg",
+    "sha256": "fd44c99010f2b010b5ad2cf9ceb49cfe4e3cd4f8f9b3aec90435305a4bb77f20",
+    "split": "train"
+  },
+  {
+    "image": "test/images/00030_-_202305222200183_jpg.rf.27ecc5fce8036067b3ae5f68531f1dc1.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_202305222200183_jpg.rf.27ecc5fce8036067b3ae5f68531f1dc1.jpg",
+    "group": "-_202305222200183_jpg",
+    "sha256": "977dfd972842a2e35cf1ca7e6a0170ee9ecd95bff487367981b719ceda1b0b56",
+    "split": "test"
+  },
+  {
+    "image": "test/images/00031_-_20230522220018_jpg.rf.14eef83c10000ddf30ddc4c0b71e3199.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_20230522220018_jpg.rf.14eef83c10000ddf30ddc4c0b71e3199.jpg",
+    "group": "-_20230522220018_jpg",
+    "sha256": "712b992db2901bfed96fef082eabfa752affc251c629bd7f1922b0dfd4969f4a",
+    "split": "test"
+  },
+  {
+    "image": "test/images/00032_-_202305222200191_jpg.rf.e85868f61acc90e98e3b9d006f4d0b91.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_202305222200191_jpg.rf.e85868f61acc90e98e3b9d006f4d0b91.jpg",
+    "group": "-_202305222200191_jpg",
+    "sha256": "ab2b5006152a54d2baedf84c81222199d514ae1611a94e7cc931d60199598a5f",
+    "split": "test"
+  },
+  {
+    "image": "train/images/00033_-_202305222200192_jpg.rf.a30011c6f0353135f846cde90682445b.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_202305222200192_jpg.rf.a30011c6f0353135f846cde90682445b.jpg",
+    "group": "-_202305222200192_jpg",
+    "sha256": "0410b4bf07b153a5ec55f8df25e386cf00b151ba46f10b6dd40a8cacfd2d2317",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00034_-_202305222200193_jpg.rf.2ce3dbd9ac113d469ac0155c48f5534b.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_202305222200193_jpg.rf.2ce3dbd9ac113d469ac0155c48f5534b.jpg",
+    "group": "-_202305222200193_jpg",
+    "sha256": "54ff02a9d1d00df533bbaf91cbafbaf51ad4fd0af315d10eba100d4caf1e2fb0",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00035_-_20230522220019_jpg.rf.9b571cd6e297cb17f92206ac72ab0f5c.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_20230522220019_jpg.rf.9b571cd6e297cb17f92206ac72ab0f5c.jpg",
+    "group": "-_20230522220019_jpg",
+    "sha256": "705db60c96ef1159b419ab955a1644f6059e63556b98e0c166985ee724516a10",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00036_-_202305222200202_jpg.rf.b039d9da77ff06d66598a5242cee90f9.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_202305222200202_jpg.rf.b039d9da77ff06d66598a5242cee90f9.jpg",
+    "group": "-_202305222200202_jpg",
+    "sha256": "6331635a71b7b03c46bfaaa0378f6da27933db7c72df6bc1209b384505af16f4",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00037_-_202305222200203_jpg.rf.4099e8451ece33fb078cfa715b791a4e.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_202305222200203_jpg.rf.4099e8451ece33fb078cfa715b791a4e.jpg",
+    "group": "-_202305222200203_jpg",
+    "sha256": "94893a47b3ed47560fd70c26692d1ca5ce0d6d8ae2fe368a3698fb25660df2c3",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00038_-_20230522220020_jpg.rf.800d050cc84b275bb80b24346e669cf8.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_20230522220020_jpg.rf.800d050cc84b275bb80b24346e669cf8.jpg",
+    "group": "-_20230522220020_jpg",
+    "sha256": "8689f748a42d44f714999500dd36b12e64bf06247d130bf79613d0b44d084b82",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00039_-_202305222200211_jpg.rf.63a472a452d9c3ca055fb5b9bd3985c6.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_202305222200211_jpg.rf.63a472a452d9c3ca055fb5b9bd3985c6.jpg",
+    "group": "-_202305222200211_jpg",
+    "sha256": "d8ef43274930179f40f0236d2f7f9df61c35ee45ca84ebd080c31f2c727a268b",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00040_-_202305222200213_jpg.rf.777a1465e48666684bb8e56c96afd31d.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_202305222200213_jpg.rf.777a1465e48666684bb8e56c96afd31d.jpg",
+    "group": "-_202305222200213_jpg",
+    "sha256": "35e072baa107ef71a7566992d162cd1e893157275f797ebba6e211e315047a3c",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00041_-_202305222200221_jpg.rf.c986eb6ee27d72c8e73e0109a4ab3354.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_202305222200221_jpg.rf.c986eb6ee27d72c8e73e0109a4ab3354.jpg",
+    "group": "-_202305222200221_jpg",
+    "sha256": "884c665b7ee6dec7b32fd342953b6c8d8cdd51e67a5b1d7c5e558cd7df44d55c",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00042_-_202305222200222_jpg.rf.115d8a8282a56974416c90a2dd3b2c19.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_202305222200222_jpg.rf.115d8a8282a56974416c90a2dd3b2c19.jpg",
+    "group": "-_202305222200222_jpg",
+    "sha256": "8b95646cbc3bbf211260ce070eaeae76a3b45582df5ff617eb76f4e22711e672",
+    "split": "train"
+  },
+  {
+    "image": "val/images/00043_-_202305222200223_jpg.rf.437e55f0b7b47b1a751b9e7624c46e94.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_202305222200223_jpg.rf.437e55f0b7b47b1a751b9e7624c46e94.jpg",
+    "group": "-_202305222200223_jpg",
+    "sha256": "5f926d87cc63d08ac12a74a14c1cf2a9c61049e40026245ad654a8c600c8025b",
+    "split": "val"
+  },
+  {
+    "image": "train/images/00044_-_202305222200224_jpg.rf.21a89dfebf9dea1aea1e47937428f07c.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_202305222200224_jpg.rf.21a89dfebf9dea1aea1e47937428f07c.jpg",
+    "group": "-_202305222200224_jpg",
+    "sha256": "d7f97eab4f54039739b1cf10dea57448db8ec0f8724c4ed6498106d5a61e6760",
+    "split": "train"
+  },
+  {
+    "image": "val/images/00045_-_20230522220022_jpg.rf.d3ffb3add756a5ba4e6f832bc24895ba.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_20230522220022_jpg.rf.d3ffb3add756a5ba4e6f832bc24895ba.jpg",
+    "group": "-_20230522220022_jpg",
+    "sha256": "402cc591ea5da4b794860b652c04e5ab3869064b42cdcd30222615ed8e1a939a",
+    "split": "val"
+  },
+  {
+    "image": "train/images/00046_-_202305222200231_jpg.rf.ef1158b76d2c2dfd7e3be027532a6f62.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_202305222200231_jpg.rf.ef1158b76d2c2dfd7e3be027532a6f62.jpg",
+    "group": "-_202305222200231_jpg",
+    "sha256": "3a304463e9ef7db0bd80a2e892e6afdc6b7e137f536283c73c360c6d7d018c6d",
+    "split": "train"
+  },
+  {
+    "image": "test/images/00047_-_202305222200233_jpg.rf.cf7502195d5781bcfd1e1f19a979c6df.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_202305222200233_jpg.rf.cf7502195d5781bcfd1e1f19a979c6df.jpg",
+    "group": "-_202305222200233_jpg",
+    "sha256": "018b4a3a75789a32016e132e36c0eaaa9c0a559465c994957cae81fffd6528d2",
+    "split": "test"
+  },
+  {
+    "image": "train/images/00048_-_20230522220023_jpg.rf.1056caf330b0b948c1f39ff4577eb0ae.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_20230522220023_jpg.rf.1056caf330b0b948c1f39ff4577eb0ae.jpg",
+    "group": "-_20230522220023_jpg",
+    "sha256": "8127c9ae7dd18064ac0ebb7ab0caf5fae0323025d7a79a1c91eccceb5d5b4821",
+    "split": "train"
+  },
+  {
+    "image": "val/images/00049_-_202305222201071_jpg.rf.75c2a4029974b4cb2cdd5650b6613b32.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_202305222201071_jpg.rf.75c2a4029974b4cb2cdd5650b6613b32.jpg",
+    "group": "-_202305222201071_jpg",
+    "sha256": "be3a77ded868f6110337dd5640a4e55704cece2a553efcaf032b8f96775d8a1f",
+    "split": "val"
+  },
+  {
+    "image": "train/images/00050_-_202305222201072_jpg.rf.f81d587a192313cca1f1f99f4958d489.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_202305222201072_jpg.rf.f81d587a192313cca1f1f99f4958d489.jpg",
+    "group": "-_202305222201072_jpg",
+    "sha256": "bb5b9aeb5447a46b5138dec4fa28d7286cec56a7ba0fe18b47d483de08e8e3bc",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00051_-_202305222201073_jpg.rf.507859e4fb6da0e8f18263e4d0a65ec4.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_202305222201073_jpg.rf.507859e4fb6da0e8f18263e4d0a65ec4.jpg",
+    "group": "-_202305222201073_jpg",
+    "sha256": "d5bdd4c16e8c42d739b58b704d86338aede70db26e32b0e36807084a9b5c26bf",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00052_-_202305222201081_jpg.rf.03fc47ea2ab37c0dd116c63efce3a5c2.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_202305222201081_jpg.rf.03fc47ea2ab37c0dd116c63efce3a5c2.jpg",
+    "group": "-_202305222201081_jpg",
+    "sha256": "bbc36deda4bcbfcd021587f378a7c24fc2811700644e7113ceeb9c26ff2fd3c1",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00053_-_202305222201082_jpg.rf.f189571e7ad1cb1bf07fcb475a5f9803.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_202305222201082_jpg.rf.f189571e7ad1cb1bf07fcb475a5f9803.jpg",
+    "group": "-_202305222201082_jpg",
+    "sha256": "589004348bdbc10635f3cc59f860b1aa1dd7106d65c2e04c25557ab1f9ac9567",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00054_-_202305222201084_jpg.rf.723ec0efb50dbdf85e5fad0033e62feb.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_202305222201084_jpg.rf.723ec0efb50dbdf85e5fad0033e62feb.jpg",
+    "group": "-_202305222201084_jpg",
+    "sha256": "72fd806f754795d874f6c7e4bc156ecb59e94032d523e292dc106e9e04836c45",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00055_-_202305222201091_jpg.rf.6b9cdae607fda1cfb09ce5bec2191517.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_202305222201091_jpg.rf.6b9cdae607fda1cfb09ce5bec2191517.jpg",
+    "group": "-_202305222201091_jpg",
+    "sha256": "dcf45c2d98a2e713c7f280f984e643b15c5c7540be7c514b62b4bc901e79ca5a",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00056_-_202305222201092_jpg.rf.b6c3764ea26ace2fe062b28bb308e84c.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_202305222201092_jpg.rf.b6c3764ea26ace2fe062b28bb308e84c.jpg",
+    "group": "-_202305222201092_jpg",
+    "sha256": "ea6942da8c42a9eba4cc0bc5728a688f6ea97f9f0cea31cacf00babed0deaa68",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00057_-_20230522220109_jpg.rf.64b34ec071a526201d3cfd94a0ed2111.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_20230522220109_jpg.rf.64b34ec071a526201d3cfd94a0ed2111.jpg",
+    "group": "-_20230522220109_jpg",
+    "sha256": "87d35d96909b17a0928dd8b699ecef2bfa542d551cf6a7d5d03230759ef1d149",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00058_-_202305222201101_jpg.rf.621def7625a039ac796619c11bbf6a7f.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_202305222201101_jpg.rf.621def7625a039ac796619c11bbf6a7f.jpg",
+    "group": "-_202305222201101_jpg",
+    "sha256": "6275598d24e43265991c5efd9b44e6e0394ec3918e179042aed6703cc81f4b9e",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00059_-_202305222201102_jpg.rf.f950a41a5e0147bfa8a3a4177f6fe474.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_202305222201102_jpg.rf.f950a41a5e0147bfa8a3a4177f6fe474.jpg",
+    "group": "-_202305222201102_jpg",
+    "sha256": "69500e3c2d882f1fad6f67fd221116214470f59d13efb6d0b85358d1027febca",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00060_-_202305222201103_jpg.rf.0d7c5c1157511d1b4a4d1adfdec3d8fb.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_202305222201103_jpg.rf.0d7c5c1157511d1b4a4d1adfdec3d8fb.jpg",
+    "group": "-_202305222201103_jpg",
+    "sha256": "79fdf2859abe59469db39a8d35ac2d825fbeaf84f79b60d745e80feb3346dc8c",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00061_-_20230522220110_jpg.rf.4aa2714de259a98878e629b970ab738d.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_20230522220110_jpg.rf.4aa2714de259a98878e629b970ab738d.jpg",
+    "group": "-_20230522220110_jpg",
+    "sha256": "dc68e203c77f93a1a221220e2484c91158ed3025c3d412044272b1ceed5453ab",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00062_-_202305222201111_jpg.rf.7606a7a5558a49632c77c63f8c14a127.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_202305222201111_jpg.rf.7606a7a5558a49632c77c63f8c14a127.jpg",
+    "group": "-_202305222201111_jpg",
+    "sha256": "a0f6788a53934ce0831f531c185db5fd4f9e0ae95edb0e43f84d0600a9011933",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00063_-_202305222201112_jpg.rf.f28075920e053cbb1ecb97c23090bbfc.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_202305222201112_jpg.rf.f28075920e053cbb1ecb97c23090bbfc.jpg",
+    "group": "-_202305222201112_jpg",
+    "sha256": "09965462dbc32050d6b49af69bb00d4393e94afef59cd4d36cfc984e8dec5305",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00064_-_20230522220112_jpg.rf.5f3f9f78fa1db192dabb70c0bae958b2.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_20230522220112_jpg.rf.5f3f9f78fa1db192dabb70c0bae958b2.jpg",
+    "group": "-_20230522220112_jpg",
+    "sha256": "d883c0fe55bf0edcfeecd7c22bd40ad8f559c350a0ec46361c2948d2f1ab1d97",
+    "split": "train"
+  },
+  {
+    "image": "val/images/00065_-_202305222201131_jpg.rf.9d4e3a1aa09a3e2f606ddf96b5b10627.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_202305222201131_jpg.rf.9d4e3a1aa09a3e2f606ddf96b5b10627.jpg",
+    "group": "-_202305222201131_jpg",
+    "sha256": "853161de8f9546a1ee1c6a5ab51873510155b8f602ceadfbe9b827fd766ab89e",
+    "split": "val"
+  },
+  {
+    "image": "val/images/00066_-_202305222201132_jpg.rf.67e44afa031f968368fb20d133fa5961.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_202305222201132_jpg.rf.67e44afa031f968368fb20d133fa5961.jpg",
+    "group": "-_202305222201132_jpg",
+    "sha256": "44367a4920325d255dcdb189f36b52a3376cd4096475a166dd3370ea1ce4b0ce",
+    "split": "val"
+  },
+  {
+    "image": "train/images/00067_-_20230522220113_jpg.rf.3defe9c5b077c1fd736a5863761b613f.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_20230522220113_jpg.rf.3defe9c5b077c1fd736a5863761b613f.jpg",
+    "group": "-_20230522220113_jpg",
+    "sha256": "85ba8a004c02c5fff75b916b68705919a920a7bbc1e2809c4828749655617aeb",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00068_-_202305222201141_jpg.rf.4ee4a1e091dcee2d57c165ae0a2dd7fa.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_202305222201141_jpg.rf.4ee4a1e091dcee2d57c165ae0a2dd7fa.jpg",
+    "group": "-_202305222201141_jpg",
+    "sha256": "1c5394d569ce7ca9b419af7587de8fbd983c98e1d66bdb02978b4467f2beb940",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00069_-_20230522220114_jpg.rf.3bf428531e7e7cf6fb5c2e5300f811c6.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_20230522220114_jpg.rf.3bf428531e7e7cf6fb5c2e5300f811c6.jpg",
+    "group": "-_20230522220114_jpg",
+    "sha256": "a87113add5fbe48f3ae4f41100815d5cb259fbd0dc57742289ab000307eaf5da",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00070_-_20230522220221_jpg.rf.1b53c747d5e2953eff8b20bea93675fe.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_20230522220221_jpg.rf.1b53c747d5e2953eff8b20bea93675fe.jpg",
+    "group": "-_20230522220221_jpg",
+    "sha256": "6e2daecff1a0a08838a31b1b593f4274706b639b465c565241cdbe7a79e2e14c",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00071_-_20230522220223_jpg.rf.169083d3287ac64aafb63c1dd5f9c7c8.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_20230522220223_jpg.rf.169083d3287ac64aafb63c1dd5f9c7c8.jpg",
+    "group": "-_20230522220223_jpg",
+    "sha256": "083376312dd910979bc8f056bafbde71daec442ceb89fd7d1bf4531ad9852b77",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00072_-_20230522220225_jpg.rf.43491e416c4abf536debfaf97f657306.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_20230522220225_jpg.rf.43491e416c4abf536debfaf97f657306.jpg",
+    "group": "-_20230522220225_jpg",
+    "sha256": "71b74c970062b629ed376426e40ac0f369f608cb2c17d850e548f9d5d380cd5f",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00073_-_20230522220226_jpg.rf.0830310bde593933c71740b9fe0a4108.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_20230522220226_jpg.rf.0830310bde593933c71740b9fe0a4108.jpg",
+    "group": "-_20230522220226_jpg",
+    "sha256": "82cd8ad06e52cd91f52ee152055152dd90d5e2d1e7ce90d10392f1b441ee0835",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00074_-_20230522220229_jpg.rf.5289e7ab02660a318f04b044206651ca.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_20230522220229_jpg.rf.5289e7ab02660a318f04b044206651ca.jpg",
+    "group": "-_20230522220229_jpg",
+    "sha256": "e8bee9be20b9063679112ad730fcd2bb55cc257b3873bde949eafb47a0ad6b30",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00075_-_20230522220234_jpg.rf.e9d85c36198c25ea0f3d46e17313c6e0.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_20230522220234_jpg.rf.e9d85c36198c25ea0f3d46e17313c6e0.jpg",
+    "group": "-_20230522220234_jpg",
+    "sha256": "68258f69bbed98de726f515759b225be1df9dafb843952b52bb56d4886f5e177",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00076_-_20230522220241_jpg.rf.2334d27d8950cdf21e7a7851f32cb64e.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_20230522220241_jpg.rf.2334d27d8950cdf21e7a7851f32cb64e.jpg",
+    "group": "-_20230522220241_jpg",
+    "sha256": "9036b56ce6f72d04cb47ae71ba5cb0d02e247d09647e45b677323a855e729685",
+    "split": "train"
+  },
+  {
+    "image": "test/images/00077_-_20230522220242_jpg.rf.3d7a866cca2665d0e5c96314a836cbce.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_20230522220242_jpg.rf.3d7a866cca2665d0e5c96314a836cbce.jpg",
+    "group": "-_20230522220242_jpg",
+    "sha256": "2b5849fa65d704b41775cb3bf6d30f03828baa6638b709cd600fe8c244264102",
+    "split": "test"
+  },
+  {
+    "image": "val/images/00078_-_20230522220244_jpg.rf.6826a93e83a95be8802933be4c118c3e.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_20230522220244_jpg.rf.6826a93e83a95be8802933be4c118c3e.jpg",
+    "group": "-_20230522220244_jpg",
+    "sha256": "ae3e81d11925eeeaefe7b80d7114c6d213458fb991391f9e087a0b545b82bc56",
+    "split": "val"
+  },
+  {
+    "image": "test/images/00079_-_20230522220249_jpg.rf.aa5c038969c9df856db0932adf887320.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_20230522220249_jpg.rf.aa5c038969c9df856db0932adf887320.jpg",
+    "group": "-_20230522220249_jpg",
+    "sha256": "d60eef5b32f04e8e5c67b2601330549a654294ae36f4c0100074eaec01492bed",
+    "split": "test"
+  },
+  {
+    "image": "train/images/00080_-_20230522220251_jpg.rf.519e8b5cf4b05d056cfe9cdb73cf2ec5.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_20230522220251_jpg.rf.519e8b5cf4b05d056cfe9cdb73cf2ec5.jpg",
+    "group": "-_20230522220251_jpg",
+    "sha256": "b2201b23593abfcf080b4413c332a63b137702519cff6ab3d27fdde6964285ec",
+    "split": "train"
+  },
+  {
+    "image": "val/images/00081_-_20230522220252_jpg.rf.65e30c7721ec232614c535003ff2cb73.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_20230522220252_jpg.rf.65e30c7721ec232614c535003ff2cb73.jpg",
+    "group": "-_20230522220252_jpg",
+    "sha256": "df46080195a0fa13e7330695379fde02484c1cb762c0ce90ccdcc19dc3cb8e8f",
+    "split": "val"
+  },
+  {
+    "image": "train/images/00082_-_20230522220254_jpg.rf.9c10915022dd8432a7cb171cf07dbad1.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_20230522220254_jpg.rf.9c10915022dd8432a7cb171cf07dbad1.jpg",
+    "group": "-_20230522220254_jpg",
+    "sha256": "a31e475dd95aba59b8e2454acdbf3447dd7b5fc80096de887eecd2b9808c133e",
+    "split": "train"
+  },
+  {
+    "image": "test/images/00083_-_20230522220257_jpg.rf.a8592e7310056c41c2e67ae697758fe9.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_20230522220257_jpg.rf.a8592e7310056c41c2e67ae697758fe9.jpg",
+    "group": "-_20230522220257_jpg",
+    "sha256": "5ccbe5f9cc50a7c03d44af7ccb887006f284eb8bb35bd46ef769f9e90c7bb1d1",
+    "split": "test"
+  },
+  {
+    "image": "test/images/00084_-_20230522220304_jpg.rf.e7d7d9f49fe3fccf96301678e1628706.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_20230522220304_jpg.rf.e7d7d9f49fe3fccf96301678e1628706.jpg",
+    "group": "-_20230522220304_jpg",
+    "sha256": "98d6eded6c57ffd24045b71cf3b9ca42b85f158d221d1712d19a01a736508ff1",
+    "split": "test"
+  },
+  {
+    "image": "val/images/00085_-_20230522220307_jpg.rf.4e18bc1f2fa238560e4488a45c77a323.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_20230522220307_jpg.rf.4e18bc1f2fa238560e4488a45c77a323.jpg",
+    "group": "-_20230522220307_jpg",
+    "sha256": "da71d42cb5bdcfe6ef4f53fddc074196a9c5ff9d183f11afc37e4fe7dbadbf30",
+    "split": "val"
+  },
+  {
+    "image": "val/images/00086_-_20230522220310_jpg.rf.1f24f725c41a0dbc425ea3ffb8de4c74.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_20230522220310_jpg.rf.1f24f725c41a0dbc425ea3ffb8de4c74.jpg",
+    "group": "-_20230522220310_jpg",
+    "sha256": "0ddeff8ebbe0d008eafeaa2054f863cc46a2b0600477673f44497b3babfb15da",
+    "split": "val"
+  },
+  {
+    "image": "test/images/00087_-_20230522220313_jpg.rf.a9ce72526e94b63635240cf3c93c73fa.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_20230522220313_jpg.rf.a9ce72526e94b63635240cf3c93c73fa.jpg",
+    "group": "-_20230522220313_jpg",
+    "sha256": "8e5b490f842248b6da868ec0a1fdf0d241cd9cb70d7a7d278121fb8c9623209d",
+    "split": "test"
+  },
+  {
+    "image": "train/images/00088_-_20230522220322_jpg.rf.6d1b8ca39289aeff9f87d6f3874afb66.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_20230522220322_jpg.rf.6d1b8ca39289aeff9f87d6f3874afb66.jpg",
+    "group": "-_20230522220322_jpg",
+    "sha256": "590bf5b46eeb4a922a087312881e9d273bdcde541fe8471fc3991b0248e43984",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00089_-_202305222203231_jpg.rf.2fddb0d4bc5a3aa05d386dc7a82bc75e.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_202305222203231_jpg.rf.2fddb0d4bc5a3aa05d386dc7a82bc75e.jpg",
+    "group": "-_202305222203231_jpg",
+    "sha256": "fa79b57760b48b1dfbdfe04649d28cee83935358f0356c4a09a54e5446da3650",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00090_-_202305222203232_jpg.rf.d8eadfc98cf85e96f5d7051f06de885b.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_202305222203232_jpg.rf.d8eadfc98cf85e96f5d7051f06de885b.jpg",
+    "group": "-_202305222203232_jpg",
+    "sha256": "32c7e35f1dcfe1b2d8169fedbdc8b8a3d0d024fec0281f96477fbe2b15f84f68",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00091_-_202305222203233_jpg.rf.df73fe4f85e13d9ea223af3c5c2914f0.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_202305222203233_jpg.rf.df73fe4f85e13d9ea223af3c5c2914f0.jpg",
+    "group": "-_202305222203233_jpg",
+    "sha256": "01ad37eaa65419353c63d2ce3a556a7c2c068a57d0f9e55bd658e1cef30ffb7b",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00092_-_20230522220323_jpg.rf.570eb30734e1069b0f64c979164e0d20.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_20230522220323_jpg.rf.570eb30734e1069b0f64c979164e0d20.jpg",
+    "group": "-_20230522220323_jpg",
+    "sha256": "4c33bb747aab9978c3333bda7bf5d3b76e1d64c01d65d6fa5104013aedb373e6",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00093_-_202305222203241_jpg.rf.7b3c57c814561851e5638e82d47db94d.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_202305222203241_jpg.rf.7b3c57c814561851e5638e82d47db94d.jpg",
+    "group": "-_202305222203241_jpg",
+    "sha256": "1771944745f3defc25c0a7ca7f94f36d11de5d3d095df036be9b74a0a241d831",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00094_-_202305222203242_jpg.rf.d7bfc1040de3c692a9109247eb6733ec.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_202305222203242_jpg.rf.d7bfc1040de3c692a9109247eb6733ec.jpg",
+    "group": "-_202305222203242_jpg",
+    "sha256": "d12e9886d34136c6493099750437046e589ac11b995fb06adc1897a4fdd925f7",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00095_-_20230522220324_jpg.rf.f4691f180dfd2f60c63b437bc6ea0e4a.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_20230522220324_jpg.rf.f4691f180dfd2f60c63b437bc6ea0e4a.jpg",
+    "group": "-_20230522220324_jpg",
+    "sha256": "88fb5089c5513aeb65ad53303f021600ce020de8dfe9b3b31270b81c89ceba67",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00096_-_20230522220328_jpg.rf.6050ad8f116a24449f66e2fcd42c84c9.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_20230522220328_jpg.rf.6050ad8f116a24449f66e2fcd42c84c9.jpg",
+    "group": "-_20230522220328_jpg",
+    "sha256": "bcd32d1e3e6bf08f4ccf265f9b39e74e087030309c0f3c8dfd738a5c78f7c37a",
+    "split": "train"
+  },
+  {
+    "image": "test/images/00097_-_20230522220330_jpg.rf.245d3fbbbdce224e2a039e8a890bc749.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_20230522220330_jpg.rf.245d3fbbbdce224e2a039e8a890bc749.jpg",
+    "group": "-_20230522220330_jpg",
+    "sha256": "2ba2635b9912a0fb8f2480195cab27dd27fc81c9caf997d697002020dc1d8807",
+    "split": "test"
+  },
+  {
+    "image": "val/images/00098_-_20230522220332_jpg.rf.9f80008535a6aa919349e00d0e103792.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_20230522220332_jpg.rf.9f80008535a6aa919349e00d0e103792.jpg",
+    "group": "-_20230522220332_jpg",
+    "sha256": "1dcc3ff78b0176e27b2099dc72490f5dbcc5677617dabde0857a0a1bdf786592",
+    "split": "val"
+  },
+  {
+    "image": "train/images/00099_-_20230522220335_jpg.rf.14f463b879b487a6bd4a8db073ae76f0.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_20230522220335_jpg.rf.14f463b879b487a6bd4a8db073ae76f0.jpg",
+    "group": "-_20230522220335_jpg",
+    "sha256": "a50543ba7758e1527e5cf31689dcb023dafce724c27c267eccd7e67bb92c490f",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00100_-_20230522220337_jpg.rf.a633d512aa9db1c611885be4138512f6.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_20230522220337_jpg.rf.a633d512aa9db1c611885be4138512f6.jpg",
+    "group": "-_20230522220337_jpg",
+    "sha256": "82e22047b1636f377f7bd814692628278a602dc5e6777801c6c6141e3ad20fe5",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00101_-_20230522220341_jpg.rf.cf56191925a5643c660c05928ca28e5d.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_20230522220341_jpg.rf.cf56191925a5643c660c05928ca28e5d.jpg",
+    "group": "-_20230522220341_jpg",
+    "sha256": "67e9adae01b40ca0258fd2fb7c49d13a2ac4c7852f9f7caaa3e437599949e9f8",
+    "split": "train"
+  },
+  {
+    "image": "test/images/00102_-_20230522220342_jpg.rf.d70384817a17fa219b3ad0f26a7f29fe.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_20230522220342_jpg.rf.d70384817a17fa219b3ad0f26a7f29fe.jpg",
+    "group": "-_20230522220342_jpg",
+    "sha256": "a14fcfbc462d3e085567f416f106c96997dc3edaed2df1758712a0bd660a0312",
+    "split": "test"
+  },
+  {
+    "image": "test/images/00103_-_202305222203461_jpg.rf.f7215262861ad95c840d3ee514ad570c.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_202305222203461_jpg.rf.f7215262861ad95c840d3ee514ad570c.jpg",
+    "group": "-_202305222203461_jpg",
+    "sha256": "83c0404dd79e8ab24b6725f2be3c87d8a6ae13b0e8b776916fe5901f0931f3b2",
+    "split": "test"
+  },
+  {
+    "image": "train/images/00104_-_20230522220346_jpg.rf.28f5556f1500899c0cbd6ac1d4c612b1.jpg",
+    "source": "BusStop.v1i.yolov8\\train\\images\\-_20230522220346_jpg.rf.28f5556f1500899c0cbd6ac1d4c612b1.jpg",
+    "group": "-_20230522220346_jpg",
+    "sha256": "088f0132ac9d8dfbb8495227a825ff698b3cd365da7758cde151cd1c6c888df7",
+    "split": "train"
+  },
+  {
+    "image": "val/images/00105_-_202305222200112_jpg.rf.706b6082eaf1155e364dee898279f2c3.jpg",
+    "source": "BusStop.v1i.yolov8\\valid\\images\\-_202305222200112_jpg.rf.706b6082eaf1155e364dee898279f2c3.jpg",
+    "group": "-_202305222200112_jpg",
+    "sha256": "3a22a6cf4a6e463881eddcf29443823f7441bc7476601431228a71b85777961c",
+    "split": "val"
+  },
+  {
+    "image": "train/images/00106_-_202305222200122_jpg.rf.86404b7307492b19b58fd1625e558021.jpg",
+    "source": "BusStop.v1i.yolov8\\valid\\images\\-_202305222200122_jpg.rf.86404b7307492b19b58fd1625e558021.jpg",
+    "group": "-_202305222200122_jpg",
+    "sha256": "412282eeb9ee8b93d6299d517918a7a867fb057f53d75c2f64e6862bd8c083b4",
+    "split": "train"
+  },
+  {
+    "image": "val/images/00107_-_202305222200131_jpg.rf.45d62ed9910a62a4dd60dedbcb962f7b.jpg",
+    "source": "BusStop.v1i.yolov8\\valid\\images\\-_202305222200131_jpg.rf.45d62ed9910a62a4dd60dedbcb962f7b.jpg",
+    "group": "-_202305222200131_jpg",
+    "sha256": "6074ba35f7f2aacf2f40e7657ec32dd294a75072af8396bcae004bf0b9e98717",
+    "split": "val"
+  },
+  {
+    "image": "train/images/00108_-_202305222200132_jpg.rf.cda0ecf2d046e61fb72d389a8fd1d8f0.jpg",
+    "source": "BusStop.v1i.yolov8\\valid\\images\\-_202305222200132_jpg.rf.cda0ecf2d046e61fb72d389a8fd1d8f0.jpg",
+    "group": "-_202305222200132_jpg",
+    "sha256": "6f95dbd3a5cf6d9ccc3f0fa180bc451e97b2dda285ce51b437c54bce1c5cd306",
+    "split": "train"
+  },
+  {
+    "image": "test/images/00109_-_202305222200143_jpg.rf.9c2dc342c604edb95bab4fa242235cac.jpg",
+    "source": "BusStop.v1i.yolov8\\valid\\images\\-_202305222200143_jpg.rf.9c2dc342c604edb95bab4fa242235cac.jpg",
+    "group": "-_202305222200143_jpg",
+    "sha256": "d521406830747c7b51927f81a23be776fb4359c91c789437ce42245e61016663",
+    "split": "test"
+  },
+  {
+    "image": "train/images/00110_-_202305222200144_jpg.rf.a0c293feef4819a7febd4a523f3ac843.jpg",
+    "source": "BusStop.v1i.yolov8\\valid\\images\\-_202305222200144_jpg.rf.a0c293feef4819a7febd4a523f3ac843.jpg",
+    "group": "-_202305222200144_jpg",
+    "sha256": "862447c344e504d2e8f694b4292e90d3c84eb2b9c6aade752cd2a98bfb7afb60",
+    "split": "train"
+  },
+  {
+    "image": "val/images/00111_-_20230522220014_jpg.rf.cf523a73fa769ee31d9527e928685b69.jpg",
+    "source": "BusStop.v1i.yolov8\\valid\\images\\-_20230522220014_jpg.rf.cf523a73fa769ee31d9527e928685b69.jpg",
+    "group": "-_20230522220014_jpg",
+    "sha256": "f459a6eb99679675ef7bb3c9242b93dcc097e27496e94ac6718100a95c845e83",
+    "split": "val"
+  },
+  {
+    "image": "train/images/00112_-_202305222200162_jpg.rf.857e3cf744ab789d143fab0057bfc794.jpg",
+    "source": "BusStop.v1i.yolov8\\valid\\images\\-_202305222200162_jpg.rf.857e3cf744ab789d143fab0057bfc794.jpg",
+    "group": "-_202305222200162_jpg",
+    "sha256": "8ea19b3be88dff2b969109c7808acba32b8e198cd4b5901844d88a8b5d90ec64",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00113_-_202305222200181_jpg.rf.6e3830ee2a9c8235a585ddfbf9489f28.jpg",
+    "source": "BusStop.v1i.yolov8\\valid\\images\\-_202305222200181_jpg.rf.6e3830ee2a9c8235a585ddfbf9489f28.jpg",
+    "group": "-_202305222200181_jpg",
+    "sha256": "d3094a0135bfbdd9891a0d3729a6a31341cf28cb2fb39cc6e959b596cac8045d",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00114_-_202305222200182_jpg.rf.28c3c825a9438296a4d4cce8567ec62d.jpg",
+    "source": "BusStop.v1i.yolov8\\valid\\images\\-_202305222200182_jpg.rf.28c3c825a9438296a4d4cce8567ec62d.jpg",
+    "group": "-_202305222200182_jpg",
+    "sha256": "be043a16d7a6fd7cc6d0ed03f752a860bb955e7086b5f640f00ddf7025c82e96",
+    "split": "train"
+  },
+  {
+    "image": "test/images/00115_-_202305222200201_jpg.rf.fbf8d22916cf955cc154940b99e7900d.jpg",
+    "source": "BusStop.v1i.yolov8\\valid\\images\\-_202305222200201_jpg.rf.fbf8d22916cf955cc154940b99e7900d.jpg",
+    "group": "-_202305222200201_jpg",
+    "sha256": "65a21a6eff736874e4e5723ad751c9652150e5374df4602d5523794bc2f43944",
+    "split": "test"
+  },
+  {
+    "image": "train/images/00116_-_20230522220021_jpg.rf.885fe2007a38e334454bb676cf5cc340.jpg",
+    "source": "BusStop.v1i.yolov8\\valid\\images\\-_20230522220021_jpg.rf.885fe2007a38e334454bb676cf5cc340.jpg",
+    "group": "-_20230522220021_jpg",
+    "sha256": "ac68dfe29c9f3a14d595e16b6286b2c09402e92cca643dd5e0e5ad85959ccc48",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00117_-_202305222200234_jpg.rf.9c83d697fa39d9fb9e87ab7ed168860a.jpg",
+    "source": "BusStop.v1i.yolov8\\valid\\images\\-_202305222200234_jpg.rf.9c83d697fa39d9fb9e87ab7ed168860a.jpg",
+    "group": "-_202305222200234_jpg",
+    "sha256": "939b5ffb963e668924363a4d41738e4c02addc314d3b6380ebfd66f72888f514",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00118_-_20230522220107_jpg.rf.98374cff4953d27791d3b199fee9b45f.jpg",
+    "source": "BusStop.v1i.yolov8\\valid\\images\\-_20230522220107_jpg.rf.98374cff4953d27791d3b199fee9b45f.jpg",
+    "group": "-_20230522220107_jpg",
+    "sha256": "71f1a666cb16228f833bfbc3a9a50781889934554e42b448d25cf0a0f9830c13",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00119_-_202305222201083_jpg.rf.5d19db1c0bd1cf497325787bb3aae8ee.jpg",
+    "source": "BusStop.v1i.yolov8\\valid\\images\\-_202305222201083_jpg.rf.5d19db1c0bd1cf497325787bb3aae8ee.jpg",
+    "group": "-_202305222201083_jpg",
+    "sha256": "f2be6b99d15475947580710a0a8452d3ca256e9c753f2c44e768967cd90c4727",
+    "split": "train"
+  },
+  {
+    "image": "test/images/00120_-_20230522220108_jpg.rf.6e924ddf3623b2b87ba7906126f4332a.jpg",
+    "source": "BusStop.v1i.yolov8\\valid\\images\\-_20230522220108_jpg.rf.6e924ddf3623b2b87ba7906126f4332a.jpg",
+    "group": "-_20230522220108_jpg",
+    "sha256": "da8ab5d5389da38e6348146676a5283641ec4133640f429d60461364fea5da66",
+    "split": "test"
+  },
+  {
+    "image": "test/images/00121_-_202305222201093_jpg.rf.5f83acb867533f8d39c541bd41e10b64.jpg",
+    "source": "BusStop.v1i.yolov8\\valid\\images\\-_202305222201093_jpg.rf.5f83acb867533f8d39c541bd41e10b64.jpg",
+    "group": "-_202305222201093_jpg",
+    "sha256": "72a8cad7305624ae39fb05f156cfb8dd3cf6b86d12a907212c81884253fa8537",
+    "split": "test"
+  },
+  {
+    "image": "train/images/00122_-_202305222201113_jpg.rf.f525ac316530454f51ec33bd480d9062.jpg",
+    "source": "BusStop.v1i.yolov8\\valid\\images\\-_202305222201113_jpg.rf.f525ac316530454f51ec33bd480d9062.jpg",
+    "group": "-_202305222201113_jpg",
+    "sha256": "bc324b2106dba26dc3c0783aee9c5aecf26337d76e9ce67700a704c8813b47bd",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00123_-_202305222201121_jpg.rf.a11ed8f15337c7397274a2c4a0a752a8.jpg",
+    "source": "BusStop.v1i.yolov8\\valid\\images\\-_202305222201121_jpg.rf.a11ed8f15337c7397274a2c4a0a752a8.jpg",
+    "group": "-_202305222201121_jpg",
+    "sha256": "246778b0ac69ceb1afb3af60a57c52507978d50b5e21752ef88d273d440175e6",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00124_-_202305222201122_jpg.rf.3908e014f14c0a4a18c004fbaca38ed5.jpg",
+    "source": "BusStop.v1i.yolov8\\valid\\images\\-_202305222201122_jpg.rf.3908e014f14c0a4a18c004fbaca38ed5.jpg",
+    "group": "-_202305222201122_jpg",
+    "sha256": "951dd910e1918890c244ee18ccc131902679b029e7cb89c7941cda335ec7372f",
+    "split": "train"
+  },
+  {
+    "image": "val/images/00125_-_202305222201123_jpg.rf.7a24d1458b36edd8914c347b68e9339c.jpg",
+    "source": "BusStop.v1i.yolov8\\valid\\images\\-_202305222201123_jpg.rf.7a24d1458b36edd8914c347b68e9339c.jpg",
+    "group": "-_202305222201123_jpg",
+    "sha256": "2656f7083573d01a6aa86817098fda179fb6e017244743ee6ac23983f50a84bb",
+    "split": "val"
+  },
+  {
+    "image": "val/images/00126_-_20230522220231_jpg.rf.462f772f3a26443a5c6fc41099dc486a.jpg",
+    "source": "BusStop.v1i.yolov8\\valid\\images\\-_20230522220231_jpg.rf.462f772f3a26443a5c6fc41099dc486a.jpg",
+    "group": "-_20230522220231_jpg",
+    "sha256": "fe755f2b112d456028eb0dd53bae2cdfbc12191f445f2381e4a1df91765bb050",
+    "split": "val"
+  },
+  {
+    "image": "test/images/00127_-_20230522220239_jpg.rf.966173bd1f0d662c316a05c5f75ed736.jpg",
+    "source": "BusStop.v1i.yolov8\\valid\\images\\-_20230522220239_jpg.rf.966173bd1f0d662c316a05c5f75ed736.jpg",
+    "group": "-_20230522220239_jpg",
+    "sha256": "2f4d9ac68d00cbe9b768442d5f200a6a6d0602f4d6c73fa7ef90170f4e711fcd",
+    "split": "test"
+  },
+  {
+    "image": "train/images/00128_-_20230522220259_jpg.rf.b221d44bc2128c22d91d6f0b891515d0.jpg",
+    "source": "BusStop.v1i.yolov8\\valid\\images\\-_20230522220259_jpg.rf.b221d44bc2128c22d91d6f0b891515d0.jpg",
+    "group": "-_20230522220259_jpg",
+    "sha256": "10d2740f1d9942a547ed1f0cc7d9f8a24dfa900c9b38d2b79e14ec4af6ef214d",
+    "split": "train"
+  },
+  {
+    "image": "val/images/00129_-_20230522220303_jpg.rf.c9eb7796e1a69a4dd765930ef24a5630.jpg",
+    "source": "BusStop.v1i.yolov8\\valid\\images\\-_20230522220303_jpg.rf.c9eb7796e1a69a4dd765930ef24a5630.jpg",
+    "group": "-_20230522220303_jpg",
+    "sha256": "60fa56e057caf2f93c6e238c753e5f565259346e3cb834c8a9f619bf60e37706",
+    "split": "val"
+  },
+  {
+    "image": "train/images/00130_-_20230522220316_jpg.rf.bd86af585c6c4dd8f8cdc0ab27a74af2.jpg",
+    "source": "BusStop.v1i.yolov8\\valid\\images\\-_20230522220316_jpg.rf.bd86af585c6c4dd8f8cdc0ab27a74af2.jpg",
+    "group": "-_20230522220316_jpg",
+    "sha256": "635b8039bdf918a15df77316828510ddcad2e1d2be362150b7ad01d1a1446e5e",
+    "split": "train"
+  }
+]

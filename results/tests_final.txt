@@ -1,0 +1,16 @@
+test_ocr_and_persistence (test_app_integration.ApplicationTests.test_ocr_and_persistence) ... 2026-12-29 22:24:59.129 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+Using CPU. Note: This module is much faster with a GPU.
+ok
+test_cer (test_core.CoreTests.test_cer) ... ok
+test_crop_clipped (test_core.CoreTests.test_crop_clipped) ... ok
+test_crop_empty (test_core.CoreTests.test_crop_empty) ... ok
+test_image (test_core.CoreTests.test_image) ... ok
+test_invalid (test_core.CoreTests.test_invalid) ... ok
+test_polygon (test_core.CoreTests.test_polygon) ... ok
+test_routes (test_core.CoreTests.test_routes) ... ok
+test_no_leakage (test_data.DataTests.test_no_leakage) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 5.082s
+
+OK

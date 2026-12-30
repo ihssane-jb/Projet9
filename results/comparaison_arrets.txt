@@ -1,0 +1,6 @@
+stop_v1 seuil 0.25 | val : arrets 11/20, fausses alertes 52/93 | test : arrets 15/20, fausses alertes 55/87
+stop_v1 seuil 0.55 | val : arrets 4/20, fausses alertes 1/93 | test : arrets 1/20, fausses alertes 7/87
+stop_v1 mAP50 99.5%  mAP50-95 89.1%
+stop_v2 seuil 0.25 | val : arrets 19/20, fausses alertes 1/93 | test : arrets 20/20, fausses alertes 1/87
+stop_v2 seuil 0.60 | val : arrets 19/20, fausses alertes 0/93 | test : arrets 19/20, fausses alertes 0/87
+stop_v2 mAP50 99.5%  mAP50-95 84.1%

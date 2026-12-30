@@ -1,0 +1,947 @@
+[
+  {
+    "image": "train/images/00000_10_jpg.rf.b8d2b353cb7f89c9aa2252eaded9ca00.jpg",
+    "source": "Public Transport.v1i.yolov8\\test\\images\\10_jpg.rf.b8d2b353cb7f89c9aa2252eaded9ca00.jpg",
+    "group": "10_jpg",
+    "sha256": "8a2a5b7f12c97f32482d0e962258ee914e14d442de21e561e9b57214eb24e389",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00001_11_jpg.rf.b06fecc3c5f518d0c9bb459ac05e852e.jpg",
+    "source": "Public Transport.v1i.yolov8\\test\\images\\11_jpg.rf.b06fecc3c5f518d0c9bb459ac05e852e.jpg",
+    "group": "11_jpg",
+    "sha256": "c48d40adc044cd2a1bbe0d6cc0d45505aab373f04c46cf70d6d099186fa77182",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00002_12_jpg.rf.354168fbd29affc2ddb4eaf0c71cefa4.jpg",
+    "source": "Public Transport.v1i.yolov8\\test\\images\\12_jpg.rf.354168fbd29affc2ddb4eaf0c71cefa4.jpg",
+    "group": "12_jpg",
+    "sha256": "3d41b71a364344fb2c122add1d3456260a94702086b1fc38e4b7b2c401e8080d",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00003_12_jpg.rf.3851c07ab2a193b1729756a5b583dcca.jpg",
+    "source": "Public Transport.v1i.yolov8\\test\\images\\12_jpg.rf.3851c07ab2a193b1729756a5b583dcca.jpg",
+    "group": "12_jpg",
+    "sha256": "fd843eae66d016d55175a2399b02e66b55b1c13511fb077f028c9aa94f94fa29",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00004_13_jpg.rf.1c211bac3680217122ddff53d10e47fb.jpg",
+    "source": "Public Transport.v1i.yolov8\\test\\images\\13_jpg.rf.1c211bac3680217122ddff53d10e47fb.jpg",
+    "group": "13_jpg",
+    "sha256": "0d3823f5cfefee94267a6b22e481cceaa4bab55fedbef5170740ce7def65eca9",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00005_17_jpg.rf.b2bcc655cf03d80ad74fe6d32af3f799.jpg",
+    "source": "Public Transport.v1i.yolov8\\test\\images\\17_jpg.rf.b2bcc655cf03d80ad74fe6d32af3f799.jpg",
+    "group": "17_jpg",
+    "sha256": "76a9519329ca56d6f2ead70dc35b3c2e2f8a38e2bc1e3ec5a2a313d27346edb8",
+    "split": "train"
+  },
+  {
+    "image": "val/images/00006_19_jpg.rf.b0e88aa14faff7bfb0a9cce3be71021d.jpg",
+    "source": "Public Transport.v1i.yolov8\\test\\images\\19_jpg.rf.b0e88aa14faff7bfb0a9cce3be71021d.jpg",
+    "group": "19_jpg",
+    "sha256": "1987baa7af2d5904286638b21a470a1e1a20c834e4982fe5382df821a6e97bac",
+    "split": "val"
+  },
+  {
+    "image": "train/images/00007_1_jpg.rf.6b41eae26aa0909f09137ddf01c46be4.jpg",
+    "source": "Public Transport.v1i.yolov8\\test\\images\\1_jpg.rf.6b41eae26aa0909f09137ddf01c46be4.jpg",
+    "group": "1_jpg",
+    "sha256": "a575560fde7158cfea3603b34ff22cd235bd10e510ef85d0748c306f1ce04fb8",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00008_26_jpg.rf.4873d502ef29b6185c3b528d3964f0d9.jpg",
+    "source": "Public Transport.v1i.yolov8\\test\\images\\26_jpg.rf.4873d502ef29b6185c3b528d3964f0d9.jpg",
+    "group": "26_jpg",
+    "sha256": "d0d602aa38f3e155f833deb6eb0906f1655100f957256dc56134a7291001a505",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00009_26_jpg.rf.87d653d5ae3e88a671cabf177bbd590d.jpg",
+    "source": "Public Transport.v1i.yolov8\\test\\images\\26_jpg.rf.87d653d5ae3e88a671cabf177bbd590d.jpg",
+    "group": "26_jpg",
+    "sha256": "8f131a2b01a3ed4d374be4fe2b60f492a65e2a0bdbc787e4bce5ceea2844f781",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00010_28_jpg.rf.b641e6ec4f7d38a8244338ab077900bf.jpg",
+    "source": "Public Transport.v1i.yolov8\\test\\images\\28_jpg.rf.b641e6ec4f7d38a8244338ab077900bf.jpg",
+    "group": "28_jpg",
+    "sha256": "b840c1c00ce8bac11bae73cb01350a6ae882c348a47418195f30055a8d79f0b1",
+    "split": "train"
+  },
+  {
+    "image": "test/images/00011_2_jpg.rf.38e7e52544e40908000872fae36202da.jpg",
+    "source": "Public Transport.v1i.yolov8\\test\\images\\2_jpg.rf.38e7e52544e40908000872fae36202da.jpg",
+    "group": "2_jpg",
+    "sha256": "593283653b1127dcb88961c5db98192ce984493162fb12d4d0140b2a43c9f574",
+    "split": "test"
+  },
+  {
+    "image": "train/images/00012_30_jpg.rf.3546499df795ae2557ddf5c1110f8add.jpg",
+    "source": "Public Transport.v1i.yolov8\\test\\images\\30_jpg.rf.3546499df795ae2557ddf5c1110f8add.jpg",
+    "group": "30_jpg",
+    "sha256": "33c10dfd102da5f9543b993464d28d17298d267139e7e0e03a717e6f7ce45fd9",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00013_36_jpg.rf.4ed890e474002801f68d38283ce28d8c.jpg",
+    "source": "Public Transport.v1i.yolov8\\test\\images\\36_jpg.rf.4ed890e474002801f68d38283ce28d8c.jpg",
+    "group": "36_jpg",
+    "sha256": "09b82ec12069839ac03fc95b88d58a2acacbdbce0e8de5905eefd8730bf39bfd",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00014_37_jpg.rf.119e9278f4ea1f58a3330f6af7ae4e28.jpg",
+    "source": "Public Transport.v1i.yolov8\\test\\images\\37_jpg.rf.119e9278f4ea1f58a3330f6af7ae4e28.jpg",
+    "group": "37_jpg",
+    "sha256": "a70c7216c96fa18a950ea268a08581a8a212a5eb099c6729fd66fabc810fcb36",
+    "split": "train"
+  },
+  {
+    "image": "test/images/00015_39_jpg.rf.81c38b16f17745527c9fd8381446d38f.jpg",
+    "source": "Public Transport.v1i.yolov8\\test\\images\\39_jpg.rf.81c38b16f17745527c9fd8381446d38f.jpg",
+    "group": "39_jpg",
+    "sha256": "abdee3cb93f80c7a0855c8e16f2bc4be3bf42038fd9ef54219e8217838676bfd",
+    "split": "test"
+  },
+  {
+    "image": "val/images/00016_3_jpg.rf.be887fa5c58592e84a592428a3976d06.jpg",
+    "source": "Public Transport.v1i.yolov8\\test\\images\\3_jpg.rf.be887fa5c58592e84a592428a3976d06.jpg",
+    "group": "3_jpg",
+    "sha256": "e1a48d43c53d0ba6f142f8ebe78bf764c7c56cf59888a3d74f2b13d475ef324e",
+    "split": "val"
+  },
+  {
+    "image": "train/images/00017_41_jpg.rf.b71b22319b2220330be67728bd4afb2e.jpg",
+    "source": "Public Transport.v1i.yolov8\\test\\images\\41_jpg.rf.b71b22319b2220330be67728bd4afb2e.jpg",
+    "group": "41_jpg",
+    "sha256": "67f0b70dc3636e5084cbaa1d468e3a5333af7da56d07b5bd1752f3b1c182545d",
+    "split": "train"
+  },
+  {
+    "image": "test/images/00018_42_jpg.rf.7370a2dec31a43121dfdb2c2984ff0da.jpg",
+    "source": "Public Transport.v1i.yolov8\\test\\images\\42_jpg.rf.7370a2dec31a43121dfdb2c2984ff0da.jpg",
+    "group": "42_jpg",
+    "sha256": "511d158a7878536f102d8e7d62d390f3124d28c4a087340f35e05504b2f8135e",
+    "split": "test"
+  },
+  {
+    "image": "train/images/00019_47_jpg.rf.b4e15744b60fd0789dc47b07f1e6c9a3.jpg",
+    "source": "Public Transport.v1i.yolov8\\test\\images\\47_jpg.rf.b4e15744b60fd0789dc47b07f1e6c9a3.jpg",
+    "group": "47_jpg",
+    "sha256": "c0cdcef63912f64043dfa66ca041204fd293fa453d0ecff78adf2cef4702ce27",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00020_49_jpg.rf.f7ef7dc2f72606cde33ffcc12162ff3f.jpg",
+    "source": "Public Transport.v1i.yolov8\\test\\images\\49_jpg.rf.f7ef7dc2f72606cde33ffcc12162ff3f.jpg",
+    "group": "49_jpg",
+    "sha256": "843243ace408f8d1b3c8c94cf73f78a134c2cbbdf3809f48526e1965dc25a8a9",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00021_7_jpg.rf.3fd67a988bf9c9f48bd686fa56cf9142.jpg",
+    "source": "Public Transport.v1i.yolov8\\test\\images\\7_jpg.rf.3fd67a988bf9c9f48bd686fa56cf9142.jpg",
+    "group": "7_jpg",
+    "sha256": "4118cf123e6aef62ad2d9eafb9a2819958208c19c26e88c544a5f7e34d2fd8a4",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00022_8_jpg.rf.68df01b5e3804c339a658cb532b62932.jpg",
+    "source": "Public Transport.v1i.yolov8\\test\\images\\8_jpg.rf.68df01b5e3804c339a658cb532b62932.jpg",
+    "group": "8_jpg",
+    "sha256": "5bb1271a7e9af58d724103ada91d22e93e6d5066e0fca9debbdbb0fce855e6b6",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00023_photo_2024-10-11_19-49-04_jpg.rf.8760fc76304f9e260aeb16f0b45d6126.jpg",
+    "source": "Public Transport.v1i.yolov8\\test\\images\\photo_2024-10-11_19-49-04_jpg.rf.8760fc76304f9e260aeb16f0b45d6126.jpg",
+    "group": "photo_2024-10-11_19-49-04_jpg",
+    "sha256": "c8129f9b0f3c36ca829fb42caa9911f14cebf9ea0dd8f009a2b88df8c0c9023a",
+    "split": "train"
+  },
+  {
+    "image": "val/images/00024_photo_2024-10-11_19-50-14_jpg.rf.f31e934592d89a4016efe60a0c73a82b.jpg",
+    "source": "Public Transport.v1i.yolov8\\test\\images\\photo_2024-10-11_19-50-14_jpg.rf.f31e934592d89a4016efe60a0c73a82b.jpg",
+    "group": "photo_2024-10-11_19-50-14_jpg",
+    "sha256": "14e328ef6763935c53b1bb372fe7ef3e94904395bb9395fe1cea2b620bfbb1fc",
+    "split": "val"
+  },
+  {
+    "image": "train/images/00025_photo_2024-10-11_19-50-26_jpg.rf.2da8bee376fbe6a1c2edbf31112f1b48.jpg",
+    "source": "Public Transport.v1i.yolov8\\test\\images\\photo_2024-10-11_19-50-26_jpg.rf.2da8bee376fbe6a1c2edbf31112f1b48.jpg",
+    "group": "photo_2024-10-11_19-50-26_jpg",
+    "sha256": "f8d8ebff8147ed19fbd88cf265fbebb1f3bb63eb92ed7253239b69387f13fa22",
+    "split": "train"
+  },
+  {
+    "image": "test/images/00026_photo_2024-10-11_19-51-32_jpg.rf.468ac6a3e0ec22902d3f189f1ea769e5.jpg",
+    "source": "Public Transport.v1i.yolov8\\test\\images\\photo_2024-10-11_19-51-32_jpg.rf.468ac6a3e0ec22902d3f189f1ea769e5.jpg",
+    "group": "photo_2024-10-11_19-51-32_jpg",
+    "sha256": "9db56871661c8ec55d5c74412918d53b79604829604304c554bd7a3885a336ed",
+    "split": "test"
+  },
+  {
+    "image": "train/images/00027_10_jpg.rf.33b0a2d72eee2cdd44e335bfe4528eaa.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\10_jpg.rf.33b0a2d72eee2cdd44e335bfe4528eaa.jpg",
+    "group": "10_jpg",
+    "sha256": "bdb050d7a6346fe51b793d05ae99ef921568dd1b2509566c3e89715d2eaffb92",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00028_11_jpg.rf.0b1afd4388a427143908c7304d1512c6.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\11_jpg.rf.0b1afd4388a427143908c7304d1512c6.jpg",
+    "group": "11_jpg",
+    "sha256": "fb1df7141dd418fd79eef1b2b5e31780642ccbb08bb48b3785afe9bed1f3d794",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00029_11_jpg.rf.6fb36d710055d37a580b24555f2c1956.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\11_jpg.rf.6fb36d710055d37a580b24555f2c1956.jpg",
+    "group": "11_jpg",
+    "sha256": "d7730e48d9887bd3eeae40df4434f54f44920b3b0f99fb5a7a56afc16fa3a166",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00030_13_jpg.rf.b1526062e4f39d922d7228b09c27194a.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\13_jpg.rf.b1526062e4f39d922d7228b09c27194a.jpg",
+    "group": "13_jpg",
+    "sha256": "81356f6ad17a9750794f3ccc56c496cb4138ba999baccecba6db5b4dbca357fb",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00031_13_jpg.rf.ebaf52ec15d331067ca40d6deb7fb7c0.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\13_jpg.rf.ebaf52ec15d331067ca40d6deb7fb7c0.jpg",
+    "group": "13_jpg",
+    "sha256": "2ede9b95362c1965dad6ff38d1e41886da970b9121dce4c6d4302c0af2cdbd50",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00032_14_jpg.rf.a770024c5474bc1ed17a0eb894d26ade.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\14_jpg.rf.a770024c5474bc1ed17a0eb894d26ade.jpg",
+    "group": "14_jpg",
+    "sha256": "f8405e94b73178f2ad4977bc8182de5c476078e21793e70127720f88d82b491f",
+    "split": "train"
+  },
+  {
+    "image": "val/images/00033_15_jpg.rf.510f47c423672ec904d4e2d52d37422e.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\15_jpg.rf.510f47c423672ec904d4e2d52d37422e.jpg",
+    "group": "15_jpg",
+    "sha256": "1835a9f9ba8c2cd421f6934ec6ec8a7ff73406d5f25564a87635849be66bc7e1",
+    "split": "val"
+  },
+  {
+    "image": "val/images/00034_15_jpg.rf.69147d41b14e73161e6bf24f7df50e0a.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\15_jpg.rf.69147d41b14e73161e6bf24f7df50e0a.jpg",
+    "group": "15_jpg",
+    "sha256": "21afd2840b09232cf053bbe3fdb591ff0663d23f6ba06f7734b7c760a718235f",
+    "split": "val"
+  },
+  {
+    "image": "train/images/00035_16_jpg.rf.68f000318d7830a9d7e05dcaba9d1200.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\16_jpg.rf.68f000318d7830a9d7e05dcaba9d1200.jpg",
+    "group": "16_jpg",
+    "sha256": "8fbb8fc2774b7e3a3b2a3bc66e52d975d8e403c6675f836e01efd5e83938cc42",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00036_17_jpg.rf.8a2998bf76831da6df474e0c10c06816.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\17_jpg.rf.8a2998bf76831da6df474e0c10c06816.jpg",
+    "group": "17_jpg",
+    "sha256": "ed5a518f5cf89553122ae770e622e1b40c35143410021f187d3289e1e9c89494",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00037_18_jpg.rf.5dae1b796fbf18a5ca05a36b94b73f8f.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\18_jpg.rf.5dae1b796fbf18a5ca05a36b94b73f8f.jpg",
+    "group": "18_jpg",
+    "sha256": "d78b587f82d87da40f2d3f923b871958c5aebe58bae0308d3d6aa1f632f76b10",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00038_18_jpg.rf.d46c5b97a223d2a12274ff3dacff4e94.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\18_jpg.rf.d46c5b97a223d2a12274ff3dacff4e94.jpg",
+    "group": "18_jpg",
+    "sha256": "6831c9373a1098354cad79c130492250e3d0fd77a7ad4d4dad3dbd8f50ee3186",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00039_1_jpg.rf.57c488300e3719e37ee0c0b7a7746739.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\1_jpg.rf.57c488300e3719e37ee0c0b7a7746739.jpg",
+    "group": "1_jpg",
+    "sha256": "7632047daeaee2d4ef76c4407b0dc4573662c518aaa6822541ddffc017959b6f",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00040_1_jpg.rf.ab78492de8b1cd63f4945055490f31f6.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\1_jpg.rf.ab78492de8b1cd63f4945055490f31f6.jpg",
+    "group": "1_jpg",
+    "sha256": "4f0c3009ad90062696226ff28d622bb18d721aa355ccb58b6014a6627c4cbca6",
+    "split": "train"
+  },
+  {
+    "image": "val/images/00041_20_jpg.rf.59a6f85feb129a30ee578809740747e6.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\20_jpg.rf.59a6f85feb129a30ee578809740747e6.jpg",
+    "group": "20_jpg",
+    "sha256": "83322a41e5093822d3b9410b117a6f58f98b8b8acd9aa3700205329461c41367",
+    "split": "val"
+  },
+  {
+    "image": "val/images/00042_20_jpg.rf.d416b1c677b3b82d2b684531604356c2.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\20_jpg.rf.d416b1c677b3b82d2b684531604356c2.jpg",
+    "group": "20_jpg",
+    "sha256": "aa0d3675a310975231b1d17a587265f5ad8bd96c8af97287b775a1d8348b6927",
+    "split": "val"
+  },
+  {
+    "image": "train/images/00043_21_jpg.rf.31c5c425e3a73c431544c7e0ddc3f7bf.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\21_jpg.rf.31c5c425e3a73c431544c7e0ddc3f7bf.jpg",
+    "group": "21_jpg",
+    "sha256": "e179cb4c4e2e2cf107e9f7935f721a557a0f0ae336aabd63a69d306bd90cbf43",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00044_21_jpg.rf.33d2aa43979ce5aab18e7855ef17944e.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\21_jpg.rf.33d2aa43979ce5aab18e7855ef17944e.jpg",
+    "group": "21_jpg",
+    "sha256": "1549c5520c3c541f7f05abe628c179fce5d58746a515c2eca6ac97973935c3ef",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00045_21_jpg.rf.9fd10c70eb7be3e171cfb0ab1db8301d.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\21_jpg.rf.9fd10c70eb7be3e171cfb0ab1db8301d.jpg",
+    "group": "21_jpg",
+    "sha256": "7d072c70c7dc3888aca5a5ca8aeb77a989d6c97f494ce0b4166839f86ebd5904",
+    "split": "train"
+  },
+  {
+    "image": "val/images/00046_22_jpg.rf.40a6b6ed53f2e0dcdc6ebb544aab471e.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\22_jpg.rf.40a6b6ed53f2e0dcdc6ebb544aab471e.jpg",
+    "group": "22_jpg",
+    "sha256": "a7110d5668f467b89e17b70c4f46fda7cc4b24b334bd507c84cdc78e743b5d6f",
+    "split": "val"
+  },
+  {
+    "image": "val/images/00047_22_jpg.rf.9a1a9181001f78b3116b771cc7e22ac9.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\22_jpg.rf.9a1a9181001f78b3116b771cc7e22ac9.jpg",
+    "group": "22_jpg",
+    "sha256": "173bbcdca98b4e87e23f771075d9d9444d394f94f47474189bf1fd85e705c677",
+    "split": "val"
+  },
+  {
+    "image": "val/images/00048_22_jpg.rf.ffa46380f91aa612cf5bca5c62da4ee1.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\22_jpg.rf.ffa46380f91aa612cf5bca5c62da4ee1.jpg",
+    "group": "22_jpg",
+    "sha256": "e9a0b8a43e1112cb0f6238cff76999e726d22e870cddf5d33699b257329b1bad",
+    "split": "val"
+  },
+  {
+    "image": "train/images/00049_23_jpg.rf.2d0c569b967260e49cc824bd31a057ec.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\23_jpg.rf.2d0c569b967260e49cc824bd31a057ec.jpg",
+    "group": "23_jpg",
+    "sha256": "5076bb3f77f4ad862f244cd53f512ad34f99a6f09b94c2a3f5b5374b5b12799e",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00050_23_jpg.rf.81cb19a8fc0b7240e0c7267541139429.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\23_jpg.rf.81cb19a8fc0b7240e0c7267541139429.jpg",
+    "group": "23_jpg",
+    "sha256": "44efc683002f2bb5f4e4d6657bc7d1c6c9dea1afbff72c3b63b5668f6ce180d4",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00051_24_jpg.rf.1ad63ea00b2ac68162ba610e2663d86b.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\24_jpg.rf.1ad63ea00b2ac68162ba610e2663d86b.jpg",
+    "group": "24_jpg",
+    "sha256": "e9fab29f45b6069f8909fab339c02439293600aba4571f24c0e04b8fec13d6fb",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00052_24_jpg.rf.cc56449284867d985ab4d3ba2f821445.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\24_jpg.rf.cc56449284867d985ab4d3ba2f821445.jpg",
+    "group": "24_jpg",
+    "sha256": "72ff031f172e36363c2b593c3a1411f49c2a051e1d469d802d218f0d9643d563",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00053_24_jpg.rf.db222421e08c7230c6aa8fa234635bfd.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\24_jpg.rf.db222421e08c7230c6aa8fa234635bfd.jpg",
+    "group": "24_jpg",
+    "sha256": "35afa36a5c30a1186bc95dc02d29bfb5430d2c792c1797181b70f00bd868dd06",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00054_25_jpg.rf.69826908b4a7f136f9ad467f8e7af493.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\25_jpg.rf.69826908b4a7f136f9ad467f8e7af493.jpg",
+    "group": "25_jpg",
+    "sha256": "5fa3825b7f850f8f0a4ff91db397142904477937ed6db8a0bfac59d19c4a2097",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00055_25_jpg.rf.7fa9c6d965ba44fc33190a4956a95553.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\25_jpg.rf.7fa9c6d965ba44fc33190a4956a95553.jpg",
+    "group": "25_jpg",
+    "sha256": "6bffe9fbb70d4e95d323a05056d5680e9faa45967b0bee483385b8e96a4e11d2",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00056_25_jpg.rf.fcc03e970630952196e35746c3f51586.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\25_jpg.rf.fcc03e970630952196e35746c3f51586.jpg",
+    "group": "25_jpg",
+    "sha256": "d928d3cce1f48e8f26063be97bcf1f24849ea12593473a2f078eea8143fead7e",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00057_26_jpg.rf.917a567ba6017b31aef55c03af144d0b.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\26_jpg.rf.917a567ba6017b31aef55c03af144d0b.jpg",
+    "group": "26_jpg",
+    "sha256": "ee05ff8f2ad35f7d3607090b7ed1e626aaf36cfff232eac309eef50df129dad6",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00058_27_jpg.rf.9c8f0883df54bcae89edf18ad6743689.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\27_jpg.rf.9c8f0883df54bcae89edf18ad6743689.jpg",
+    "group": "27_jpg",
+    "sha256": "3df50c005b3ef768c9ee14bde190f14e0d374e07a228670ce6e850769332bd01",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00059_27_jpg.rf.e1c70492f1fd8ad6bf79b8cf4934100c.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\27_jpg.rf.e1c70492f1fd8ad6bf79b8cf4934100c.jpg",
+    "group": "27_jpg",
+    "sha256": "8d9fe6b28e488ae421fc533ee3028e1b91570cc86fb216fb4d54df2b95415df4",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00060_28_jpg.rf.6c794d2f50b17d93d780059c0d0e5c84.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\28_jpg.rf.6c794d2f50b17d93d780059c0d0e5c84.jpg",
+    "group": "28_jpg",
+    "sha256": "d3c6610533b6aba1a20ce4b13599359dfd32dc184062ed1fcdc92721453076d2",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00061_28_jpg.rf.9d4611ae234d9f81cc184598eec6b07c.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\28_jpg.rf.9d4611ae234d9f81cc184598eec6b07c.jpg",
+    "group": "28_jpg",
+    "sha256": "6292ebc2c400f9d5dcbc4169726f2ad94611799938721e0b26d9033f4b19785e",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00062_29_jpg.rf.32b4454696831e038e0569122a385750.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\29_jpg.rf.32b4454696831e038e0569122a385750.jpg",
+    "group": "29_jpg",
+    "sha256": "cb4dbfeb64858bb87a103c3ac035907fca5f2752ad7f01cb1825e19dc9cc8019",
+    "split": "train"
+  },
+  {
+    "image": "test/images/00063_2_jpg.rf.183fb6e405f2e02753c01c49395b44a3.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\2_jpg.rf.183fb6e405f2e02753c01c49395b44a3.jpg",
+    "group": "2_jpg",
+    "sha256": "c7aeca74da059b47fc24f41e05e27b24635d194049bb6b2c822348402bd072d0",
+    "split": "test"
+  },
+  {
+    "image": "test/images/00064_2_jpg.rf.dbdecf250f991ef5ff45f4bc9a7143aa.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\2_jpg.rf.dbdecf250f991ef5ff45f4bc9a7143aa.jpg",
+    "group": "2_jpg",
+    "sha256": "e172dc0fabe1dff60021bfdf2acca6d4e4b82219d8a6f1703fbd602c978489f8",
+    "split": "test"
+  },
+  {
+    "image": "train/images/00065_30_jpg.rf.81a98aec5cce1262e0cc118f97968d81.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\30_jpg.rf.81a98aec5cce1262e0cc118f97968d81.jpg",
+    "group": "30_jpg",
+    "sha256": "a4815ec8300fbeff77f864f7fa5ab9748bf00672175e7f3eb7ade782c0f1a2af",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00066_30_jpg.rf.fcef718c2ebc53b385d8c43059a8ef58.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\30_jpg.rf.fcef718c2ebc53b385d8c43059a8ef58.jpg",
+    "group": "30_jpg",
+    "sha256": "81b0a1296efc0a30aad68ac2c75349db66c23d784677843e314202336b645fbb",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00067_31_jpg.rf.d4c6a93c9e567f63129b999d9fe259e9.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\31_jpg.rf.d4c6a93c9e567f63129b999d9fe259e9.jpg",
+    "group": "31_jpg",
+    "sha256": "43177ba5ae4f67877bc5151036c5561f9ea38af38b180f7851ddce272b0f5cb2",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00068_32_jpg.rf.8f60b2f6de64507befd0b3317bf8e5da.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\32_jpg.rf.8f60b2f6de64507befd0b3317bf8e5da.jpg",
+    "group": "32_jpg",
+    "sha256": "2d6642934901f36b3b6b273248a67331fc5a6baa11a7ca439c7d4f5038254573",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00069_32_jpg.rf.ee3e82fdbecd4738d232604f1f562e9c.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\32_jpg.rf.ee3e82fdbecd4738d232604f1f562e9c.jpg",
+    "group": "32_jpg",
+    "sha256": "a99828e929e7051b5ec5f5fa47fe9deb7dc7cba911a82e10a258d454806cc91b",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00070_33_jpg.rf.dfb79acde2fe00aa2b1ef77ce4608cd3.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\33_jpg.rf.dfb79acde2fe00aa2b1ef77ce4608cd3.jpg",
+    "group": "33_jpg",
+    "sha256": "9b8c7186a67f568d422332e777782a66618430752e90b3f1ac0be54d86490887",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00071_33_jpg.rf.f4ad0c28663f16c9d10084c2f8a41ef5.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\33_jpg.rf.f4ad0c28663f16c9d10084c2f8a41ef5.jpg",
+    "group": "33_jpg",
+    "sha256": "981257c2fe8f0c98dbee7bd83d6e433a35b67f02f2468c9dff913d86d27cc171",
+    "split": "train"
+  },
+  {
+    "image": "test/images/00072_34_jpg.rf.a92a3517c292f47f15207a88ab1bbdc0.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\34_jpg.rf.a92a3517c292f47f15207a88ab1bbdc0.jpg",
+    "group": "34_jpg",
+    "sha256": "95e6157f0bfb6ea614f50579259a99ce174688286e15176b0a506733a11c2b69",
+    "split": "test"
+  },
+  {
+    "image": "test/images/00073_35_jpg.rf.9f7d2449b1bc8ca59f24c556bc3e9d18.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\35_jpg.rf.9f7d2449b1bc8ca59f24c556bc3e9d18.jpg",
+    "group": "35_jpg",
+    "sha256": "07f431f848162cc01dafb821751387af3c2fc9f3fd7a76c1cd2d0bd1bdd93680",
+    "split": "test"
+  },
+  {
+    "image": "test/images/00074_35_jpg.rf.afcacfef920c3995fad7d6041e6bc67f.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\35_jpg.rf.afcacfef920c3995fad7d6041e6bc67f.jpg",
+    "group": "35_jpg",
+    "sha256": "590ee93a41b806388ca1e3475a33db50572469699caad6ed344f91d1d25483af",
+    "split": "test"
+  },
+  {
+    "image": "test/images/00075_35_jpg.rf.be7bc2f9425c3978eba67c270a81c884.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\35_jpg.rf.be7bc2f9425c3978eba67c270a81c884.jpg",
+    "group": "35_jpg",
+    "sha256": "b827788988c22316d0513f66b884e1f978c1f68792ea9ec696337dfa15bec8c2",
+    "split": "test"
+  },
+  {
+    "image": "train/images/00076_36_jpg.rf.18e4e830b5596c05dce64512adaf392b.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\36_jpg.rf.18e4e830b5596c05dce64512adaf392b.jpg",
+    "group": "36_jpg",
+    "sha256": "dbab36db86d3ee981253eb4e3d53b19eb73eeefbd6ef0fb8b2597522720db828",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00077_36_jpg.rf.3f0986c7aa11092c6ca9e3b5bea63f3a.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\36_jpg.rf.3f0986c7aa11092c6ca9e3b5bea63f3a.jpg",
+    "group": "36_jpg",
+    "sha256": "656f33e5e4de5cf4c954b52dc59c5c39ccf58bccb1c7f3e3177a44e8276d086d",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00078_37_jpg.rf.08a9e64c8748c42a4e1cf8db6add484e.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\37_jpg.rf.08a9e64c8748c42a4e1cf8db6add484e.jpg",
+    "group": "37_jpg",
+    "sha256": "fbbec81b5247d70320c709c34b57232706ffb8422d7008b2239925f49b03584a",
+    "split": "train"
+  },
+  {
+    "image": "test/images/00079_38_jpg.rf.1336684e9473806459531ad60bc5e7be.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\38_jpg.rf.1336684e9473806459531ad60bc5e7be.jpg",
+    "group": "38_jpg",
+    "sha256": "f06303b49e2be21db229f4b675eaeb4b6527e44f93c864f7d9c9a68df6ead577",
+    "split": "test"
+  },
+  {
+    "image": "test/images/00080_38_jpg.rf.38808c608449de2a8e014ea58f7bf043.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\38_jpg.rf.38808c608449de2a8e014ea58f7bf043.jpg",
+    "group": "38_jpg",
+    "sha256": "d23b16e74923946b28105dcbec54eede91176b66497123c291ac27b4cbc28ab2",
+    "split": "test"
+  },
+  {
+    "image": "test/images/00081_39_jpg.rf.a5d6f0f365b77ce8a48abac693c472cf.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\39_jpg.rf.a5d6f0f365b77ce8a48abac693c472cf.jpg",
+    "group": "39_jpg",
+    "sha256": "ef80e7f0a849ab3380b6e91362112ce66499300dc1ba94ba82654f5115247ef3",
+    "split": "test"
+  },
+  {
+    "image": "val/images/00082_3_jpg.rf.7b380bc30bffd79928c32832e02b49a8.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\3_jpg.rf.7b380bc30bffd79928c32832e02b49a8.jpg",
+    "group": "3_jpg",
+    "sha256": "a1853297c9f9177645c8b6f51a0548be6b269e2ba2d235a6d5dd2afddd90fd3a",
+    "split": "val"
+  },
+  {
+    "image": "val/images/00083_3_jpg.rf.d6e7ca46c19f188611500b3d7a33e04c.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\3_jpg.rf.d6e7ca46c19f188611500b3d7a33e04c.jpg",
+    "group": "3_jpg",
+    "sha256": "4ebb1360759cf8157f8f77482a48365cc385a7bc74e02f1e633fb080be3ad6e4",
+    "split": "val"
+  },
+  {
+    "image": "train/images/00084_40_jpg.rf.d1f5a7db692f506c12f6b63c054ee805.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\40_jpg.rf.d1f5a7db692f506c12f6b63c054ee805.jpg",
+    "group": "40_jpg",
+    "sha256": "f9da4ee25459b81c20fe39b75ee999847357bc05f53841153f975583b9264219",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00085_40_jpg.rf.d46e908eca2bd954d317e0a1037f3f12.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\40_jpg.rf.d46e908eca2bd954d317e0a1037f3f12.jpg",
+    "group": "40_jpg",
+    "sha256": "0892d08329b117fd68e031cabee0db4919afca989e96c6c3749bf586517d9634",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00086_41_jpg.rf.1fe76b9357aaef7bee242f49c9117ebc.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\41_jpg.rf.1fe76b9357aaef7bee242f49c9117ebc.jpg",
+    "group": "41_jpg",
+    "sha256": "46ec6eb85f6cefcfdae366f993c50e7dfbc1bffd788d242cfc2165bc195d33f0",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00087_41_jpg.rf.281ad0df037df5cad8820f6764808456.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\41_jpg.rf.281ad0df037df5cad8820f6764808456.jpg",
+    "group": "41_jpg",
+    "sha256": "9fd85104c216d2b9f42c138e0d78d888152be75490cf16e84676b36deb4cac2c",
+    "split": "train"
+  },
+  {
+    "image": "test/images/00088_43_jpg.rf.698103d8571aee601b091f0b4327969c.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\43_jpg.rf.698103d8571aee601b091f0b4327969c.jpg",
+    "group": "43_jpg",
+    "sha256": "0f14f149d5377ee36f03eb49f074910e305415056761f0119b24afc3ebd9722e",
+    "split": "test"
+  },
+  {
+    "image": "test/images/00089_43_jpg.rf.f16353115e68b42ea1265c39f902d2e6.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\43_jpg.rf.f16353115e68b42ea1265c39f902d2e6.jpg",
+    "group": "43_jpg",
+    "sha256": "edcf27f559cbdcab46264dc442ce4e27eafe444abc378446e7e1cbed74e77074",
+    "split": "test"
+  },
+  {
+    "image": "train/images/00090_44_jpg.rf.0e6fb56060e650d721457624a241cfac.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\44_jpg.rf.0e6fb56060e650d721457624a241cfac.jpg",
+    "group": "44_jpg",
+    "sha256": "d6f7f602c5bc23b2a85f50c67d758a099e4908de3fb2d092f70ea599ce9572a0",
+    "split": "train"
+  },
+  {
+    "image": "val/images/00091_45_jpg.rf.a0593d8778a3541d647e850dd3ed9ec4.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\45_jpg.rf.a0593d8778a3541d647e850dd3ed9ec4.jpg",
+    "group": "45_jpg",
+    "sha256": "25d00f101a70970f840326255905fde716b13f7408c774fffa9d57aef9ba59eb",
+    "split": "val"
+  },
+  {
+    "image": "train/images/00092_46_jpg.rf.ac53295f9d0a1ac6df64ad705bcce63d.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\46_jpg.rf.ac53295f9d0a1ac6df64ad705bcce63d.jpg",
+    "group": "46_jpg",
+    "sha256": "04ef4b67484dc401bad9ebcd97b1db7231255ae7b188eac1bd73563522f6b2f7",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00093_48_jpg.rf.102f339e27bdb303bf1b72a08f0fb280.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\48_jpg.rf.102f339e27bdb303bf1b72a08f0fb280.jpg",
+    "group": "48_jpg",
+    "sha256": "c69468fe9936a670c1fb69c33cbb339154303a66da9423f787dc539285c6e664",
+    "split": "train"
+  },
+  {
+    "image": "test/images/00094_4_jpg.rf.6eaeba9fa18bce25c279eab1606fb67b.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\4_jpg.rf.6eaeba9fa18bce25c279eab1606fb67b.jpg",
+    "group": "4_jpg",
+    "sha256": "81362b21620541e0c184e954ceefa9fd574114ce81cb82c459814411dff48e82",
+    "split": "test"
+  },
+  {
+    "image": "val/images/00095_50_jpg.rf.18d80e5164c76520b1643c39c0343301.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\50_jpg.rf.18d80e5164c76520b1643c39c0343301.jpg",
+    "group": "50_jpg",
+    "sha256": "e6605f8885a24ba0ffd73082a5abcfca6312bd55dbde451b4032c083019c6415",
+    "split": "val"
+  },
+  {
+    "image": "train/images/00096_5_jpg.rf.22f719efcf33855654c0685bb3500f20.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\5_jpg.rf.22f719efcf33855654c0685bb3500f20.jpg",
+    "group": "5_jpg",
+    "sha256": "481a3c34c2900543b1ad0d323d70e39d5235dc704939ec7a8816bf08a0260b7d",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00097_5_jpg.rf.db6015dba8090083467750ca3a6e6f22.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\5_jpg.rf.db6015dba8090083467750ca3a6e6f22.jpg",
+    "group": "5_jpg",
+    "sha256": "785e435d8ac1916b71aec8a96ac31cf45766fc74a5c3f7616eb283056d6831cf",
+    "split": "train"
+  },
+  {
+    "image": "val/images/00098_6_jpg.rf.34ce9f0529af28163b27809b7e5e29d7.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\6_jpg.rf.34ce9f0529af28163b27809b7e5e29d7.jpg",
+    "group": "6_jpg",
+    "sha256": "17a6052c1ae89f38f528c652e803cc4c3158071a782e50df0ddc58f34d61b433",
+    "split": "val"
+  },
+  {
+    "image": "val/images/00099_6_jpg.rf.59977362ff06ca8230eafe4677129b7c.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\6_jpg.rf.59977362ff06ca8230eafe4677129b7c.jpg",
+    "group": "6_jpg",
+    "sha256": "c0756b428bd8a77f215d8d1b3eeff4daafd6386c6080d2f2fcbd52e1e76cc44b",
+    "split": "val"
+  },
+  {
+    "image": "val/images/00100_6_jpg.rf.59c10145b3f835bc98f8a1df12732a99.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\6_jpg.rf.59c10145b3f835bc98f8a1df12732a99.jpg",
+    "group": "6_jpg",
+    "sha256": "8dcbd9fe7c97f9c7945f3a93367f398d1781770a464dba486051b198001ffaba",
+    "split": "val"
+  },
+  {
+    "image": "train/images/00101_7_jpg.rf.0aa8651e786e73d7e8eaf35dab430dc2.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\7_jpg.rf.0aa8651e786e73d7e8eaf35dab430dc2.jpg",
+    "group": "7_jpg",
+    "sha256": "a658e8c785ff7171b1d56693d3e3fdc9598e8a683615e5c39c050071fd2cf301",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00102_7_jpg.rf.290e3ce7bf874fd4cddb93dcecbf0c0d.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\7_jpg.rf.290e3ce7bf874fd4cddb93dcecbf0c0d.jpg",
+    "group": "7_jpg",
+    "sha256": "4cc6825373a79afd655531e7838b98e7fd96ebab54d56e3689a765f17fa07f67",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00103_8_jpg.rf.39a3740afe7c285fb74a7d6ec3d52edb.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\8_jpg.rf.39a3740afe7c285fb74a7d6ec3d52edb.jpg",
+    "group": "8_jpg",
+    "sha256": "8cf26a00c405da609c52b36c22975bd2c209b97f6c0a3093ca98ed5d5094ea09",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00104_8_jpg.rf.7a9a90618103c805a3a7db9194a11cb9.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\8_jpg.rf.7a9a90618103c805a3a7db9194a11cb9.jpg",
+    "group": "8_jpg",
+    "sha256": "4c98c05b7c151f811a43d2204bdfd45f4208d674287e196c0f45ddf2ab46ae9d",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00105_9_jpg.rf.6bdad8c5141db3edda42d229ffcdec14.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\9_jpg.rf.6bdad8c5141db3edda42d229ffcdec14.jpg",
+    "group": "9_jpg",
+    "sha256": "7ce438aaf7ca394a8b5f38cdc7b1ff489c64af8e61361b798ab58d5f2f43db54",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00106_9_jpg.rf.c913bcd3f8c27a0dc915298d21d8145c.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\9_jpg.rf.c913bcd3f8c27a0dc915298d21d8145c.jpg",
+    "group": "9_jpg",
+    "sha256": "b7c450c8e64a331908c24cd93aa6e2fd5a820f3665a708feb9523bb9cdc61a72",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00107_photo_2024-10-11_19-49-34_jpg.rf.9cfac548df544edee57fbb1b11bd63d2.jpg",
+    "source": "Public Transport.v1i.yolov8\\train\\images\\photo_2024-10-11_19-49-34_jpg.rf.9cfac548df544edee57fbb1b11bd63d2.jpg",
+    "group": "photo_2024-10-11_19-49-34_jpg",
+    "sha256": "27321e45dc503c6f370aa0db14b5251dc5e2f125c18cd836b2e96bd997127929",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00108_10_jpg.rf.ae8d1a8081d234c4776780a5caf926fd.jpg",
+    "source": "Public Transport.v1i.yolov8\\valid\\images\\10_jpg.rf.ae8d1a8081d234c4776780a5caf926fd.jpg",
+    "group": "10_jpg",
+    "sha256": "8c3906788ab1d8518d9482ea59a01214a79bb35fc4fd125c52749226b63d64ea",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00109_12_jpg.rf.db9156d050cda7f03d7e6a137f11eb99.jpg",
+    "source": "Public Transport.v1i.yolov8\\valid\\images\\12_jpg.rf.db9156d050cda7f03d7e6a137f11eb99.jpg",
+    "group": "12_jpg",
+    "sha256": "417d667885b6c1c28f2f90730d34987961f386d62a83e22087413a39805d8726",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00110_14_jpg.rf.1a19a984672d09280784875c255b25e6.jpg",
+    "source": "Public Transport.v1i.yolov8\\valid\\images\\14_jpg.rf.1a19a984672d09280784875c255b25e6.jpg",
+    "group": "14_jpg",
+    "sha256": "fea9d46f34c65a1ecb5f4f6038c0fc4b93c49727e12f89906b0b5947cc2710c6",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00111_14_jpg.rf.b4f0df9e0c78eb1b343529f353750086.jpg",
+    "source": "Public Transport.v1i.yolov8\\valid\\images\\14_jpg.rf.b4f0df9e0c78eb1b343529f353750086.jpg",
+    "group": "14_jpg",
+    "sha256": "794fd21e3e7e2992a9f4e391b0532f22dc7f9445f43b2789cbbba60d39a4d95c",
+    "split": "train"
+  },
+  {
+    "image": "val/images/00112_15_jpg.rf.ecd343212c2438f3db35e95330bb7e0b.jpg",
+    "source": "Public Transport.v1i.yolov8\\valid\\images\\15_jpg.rf.ecd343212c2438f3db35e95330bb7e0b.jpg",
+    "group": "15_jpg",
+    "sha256": "f23f6e92c3003fb8644b543abcbdbf2c57f6758d3acaf7c2684f4e61bddcbebc",
+    "split": "val"
+  },
+  {
+    "image": "train/images/00113_16_jpg.rf.7b4e7232512d4913ee216f57d24a3231.jpg",
+    "source": "Public Transport.v1i.yolov8\\valid\\images\\16_jpg.rf.7b4e7232512d4913ee216f57d24a3231.jpg",
+    "group": "16_jpg",
+    "sha256": "90e733a4757a779f6b20223fba103e3e699454beb5f64d0461af44be3ea73866",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00114_16_jpg.rf.9a9cc0f89bc5b13bf125df3786878b8c.jpg",
+    "source": "Public Transport.v1i.yolov8\\valid\\images\\16_jpg.rf.9a9cc0f89bc5b13bf125df3786878b8c.jpg",
+    "group": "16_jpg",
+    "sha256": "f55509495129615a62ed146828300be9e7908c9c83ea353ad92a9218e522387b",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00115_17_jpg.rf.d64b5506932196fb96660f9f033f3e7a.jpg",
+    "source": "Public Transport.v1i.yolov8\\valid\\images\\17_jpg.rf.d64b5506932196fb96660f9f033f3e7a.jpg",
+    "group": "17_jpg",
+    "sha256": "5c76566ed76f360b3e5cb05194a1cbdb259d3ffba1820e5b05f0f171bcb0760a",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00116_18_jpg.rf.8e0df2fbd9e894442051c86c46a93b22.jpg",
+    "source": "Public Transport.v1i.yolov8\\valid\\images\\18_jpg.rf.8e0df2fbd9e894442051c86c46a93b22.jpg",
+    "group": "18_jpg",
+    "sha256": "448d4702a41a237f4b88397e28f0660eb109eb4f03c7a8a155b9cfb922725e4a",
+    "split": "train"
+  },
+  {
+    "image": "val/images/00117_19_jpg.rf.85209636d53b27127505fd6a9008a143.jpg",
+    "source": "Public Transport.v1i.yolov8\\valid\\images\\19_jpg.rf.85209636d53b27127505fd6a9008a143.jpg",
+    "group": "19_jpg",
+    "sha256": "1899dbf036396e59a5d38fc09065cf11ff6df4d2b461afb6bb5553cf64f55243",
+    "split": "val"
+  },
+  {
+    "image": "val/images/00118_19_jpg.rf.ed368c5ac2fdbc37d8242836cafeaf30.jpg",
+    "source": "Public Transport.v1i.yolov8\\valid\\images\\19_jpg.rf.ed368c5ac2fdbc37d8242836cafeaf30.jpg",
+    "group": "19_jpg",
+    "sha256": "6d3f4e7872c6af3afa92b3c045027ab4dc3d42af8a5414a19aa16399df220dc7",
+    "split": "val"
+  },
+  {
+    "image": "train/images/00119_23_jpg.rf.7fd7c97d6211f78692b77e8d4c19d1f0.jpg",
+    "source": "Public Transport.v1i.yolov8\\valid\\images\\23_jpg.rf.7fd7c97d6211f78692b77e8d4c19d1f0.jpg",
+    "group": "23_jpg",
+    "sha256": "86ef8d621fbd4b842c300a01aba693c8438f9f2b1483b87f7e694b54f9aadb75",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00120_27_jpg.rf.379c05fe666b4d414fda43cb56070752.jpg",
+    "source": "Public Transport.v1i.yolov8\\valid\\images\\27_jpg.rf.379c05fe666b4d414fda43cb56070752.jpg",
+    "group": "27_jpg",
+    "sha256": "b89b555ad5d0aea82e0dbd31aec8402fced2c555d4b937db502594b9dc2cb237",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00121_29_jpg.rf.ce0afea14202e02d56503e5bfa46690b.jpg",
+    "source": "Public Transport.v1i.yolov8\\valid\\images\\29_jpg.rf.ce0afea14202e02d56503e5bfa46690b.jpg",
+    "group": "29_jpg",
+    "sha256": "69ee107f4088e4baa18221fb27f4352846902a32bbb714bd27dad86880af8300",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00122_31_jpg.rf.0fdbc02804a270a8779979143be02344.jpg",
+    "source": "Public Transport.v1i.yolov8\\valid\\images\\31_jpg.rf.0fdbc02804a270a8779979143be02344.jpg",
+    "group": "31_jpg",
+    "sha256": "44e20b5f46a220a5b93cc8d21a136fdd74d7ade7fc93aa455b0ac779fd3df7e4",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00123_31_jpg.rf.915716e3154c1c3c362e2054a8934872.jpg",
+    "source": "Public Transport.v1i.yolov8\\valid\\images\\31_jpg.rf.915716e3154c1c3c362e2054a8934872.jpg",
+    "group": "31_jpg",
+    "sha256": "526f2ccbb695cbad7f778f375690cc418f4839f233255e30181f661393832ce8",
+    "split": "train"
+  },
+  {
+    "image": "test/images/00124_34_jpg.rf.4a86fc6744c29974d3506aca43fb5de4.jpg",
+    "source": "Public Transport.v1i.yolov8\\valid\\images\\34_jpg.rf.4a86fc6744c29974d3506aca43fb5de4.jpg",
+    "group": "34_jpg",
+    "sha256": "e5a12b42a5bee9e21d8fa5355262a8a76efdddddb98ea942705128038eab630a",
+    "split": "test"
+  },
+  {
+    "image": "train/images/00125_37_jpg.rf.51ff738cd627714a6038bbfd018abb70.jpg",
+    "source": "Public Transport.v1i.yolov8\\valid\\images\\37_jpg.rf.51ff738cd627714a6038bbfd018abb70.jpg",
+    "group": "37_jpg",
+    "sha256": "51022000a7306cec2ae7084f842c339af11f372e2488155a173f030270992258",
+    "split": "train"
+  },
+  {
+    "image": "test/images/00126_38_jpg.rf.75da7948143301f02a2370002a785d6e.jpg",
+    "source": "Public Transport.v1i.yolov8\\valid\\images\\38_jpg.rf.75da7948143301f02a2370002a785d6e.jpg",
+    "group": "38_jpg",
+    "sha256": "59b1e1ca4e1b45abd2b756aea40e0975ae3bbdf74916603d4d0247cc6cdfef55",
+    "split": "test"
+  },
+  {
+    "image": "test/images/00127_39_jpg.rf.2409b763b0cc2bf2d8c36b2650b6013d.jpg",
+    "source": "Public Transport.v1i.yolov8\\valid\\images\\39_jpg.rf.2409b763b0cc2bf2d8c36b2650b6013d.jpg",
+    "group": "39_jpg",
+    "sha256": "649806c74b78275c385f04bc06623f5f62e827ba77dc12d8fc899f585bc529e5",
+    "split": "test"
+  },
+  {
+    "image": "train/images/00128_40_jpg.rf.0015771cd7787767e3d58afb9628a11f.jpg",
+    "source": "Public Transport.v1i.yolov8\\valid\\images\\40_jpg.rf.0015771cd7787767e3d58afb9628a11f.jpg",
+    "group": "40_jpg",
+    "sha256": "647bc90823e9d0d22ef0f846430767192674a7164a1e7219b831bcd7c5f705b2",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00129_44_jpg.rf.ed202732e0f9425e53e6ca8f036eaf08.jpg",
+    "source": "Public Transport.v1i.yolov8\\valid\\images\\44_jpg.rf.ed202732e0f9425e53e6ca8f036eaf08.jpg",
+    "group": "44_jpg",
+    "sha256": "684107dfe193a79024cd0dfcfea2bb76f08d55eba392e0983eed8cdd8489f849",
+    "split": "train"
+  },
+  {
+    "image": "val/images/00130_45_jpg.rf.6fbd44d726c4cd4749719fcaa0cdab7d.jpg",
+    "source": "Public Transport.v1i.yolov8\\valid\\images\\45_jpg.rf.6fbd44d726c4cd4749719fcaa0cdab7d.jpg",
+    "group": "45_jpg",
+    "sha256": "e763cc9d37fbf031255009b0e2885989cb4b80cc33e02a14c1a2e821076f70cb",
+    "split": "val"
+  },
+  {
+    "image": "test/images/00131_4_jpg.rf.5a9b14c119a8e6bf64dfbd72280119a5.jpg",
+    "source": "Public Transport.v1i.yolov8\\valid\\images\\4_jpg.rf.5a9b14c119a8e6bf64dfbd72280119a5.jpg",
+    "group": "4_jpg",
+    "sha256": "db2de6d0423823a2690a52efce67184b0cfcb59c604de5fcad07c1c3e3af41f0",
+    "split": "test"
+  },
+  {
+    "image": "test/images/00132_4_jpg.rf.7b3bf6e9b5b3276adb8da475a04b0e1c.jpg",
+    "source": "Public Transport.v1i.yolov8\\valid\\images\\4_jpg.rf.7b3bf6e9b5b3276adb8da475a04b0e1c.jpg",
+    "group": "4_jpg",
+    "sha256": "0c265838f96d8db2f8999e7a158d6752384623d781f7b90fd65c63662262d4ff",
+    "split": "test"
+  },
+  {
+    "image": "train/images/00133_5_jpg.rf.12cf5f8e4fb68d8791d459fa6b7d5206.jpg",
+    "source": "Public Transport.v1i.yolov8\\valid\\images\\5_jpg.rf.12cf5f8e4fb68d8791d459fa6b7d5206.jpg",
+    "group": "5_jpg",
+    "sha256": "29f36cea322479520f69fa53e1c4e38f3429e3608fedddc10031d516e46ef131",
+    "split": "train"
+  },
+  {
+    "image": "train/images/00134_9_jpg.rf.b2b782f1a36549f96d5391b08352f640.jpg",
+    "source": "Public Transport.v1i.yolov8\\valid\\images\\9_jpg.rf.b2b782f1a36549f96d5391b08352f640.jpg",
+    "group": "9_jpg",
+    "sha256": "97ae11e19c73529c8645a3c8be8c7ea58755d3fe45f4e44e2570b35af1f09c92",
+    "split": "train"
+  }
+]

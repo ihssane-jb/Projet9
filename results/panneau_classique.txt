@@ -1,0 +1,4 @@
+Reglage retenu (saturation, valeur, fermeture, marge) : (60, 100, 7, 0.15)
+train+val  92 scenes : IoU >= 0,5 48, numero entierement couvert 49
+test       16 scenes : IoU >= 0,5 9, numero entierement couvert 5
+YOLO sur les memes 16 scenes de test : IoU >= 0,5 14
